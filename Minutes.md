@@ -1,16 +1,16 @@
 2021-03-17 Call
 
 Attendees:
-BJ Hargrave
-James Hunt
-David Bosschaert
-Tom Watson
-Tim Ward
-Kai Hackbarth
-Ray Augé
-Todor Boev
-Jürgen Albert
-Karl Pauls
+BJ Hargrave,
+James Hunt,
+David Bosschaert,
+Tom Watson,
+Tim Ward,
+Kai Hackbarth,
+Ray Augé,
+Todor Boev,
+Jürgen Albert,
+Karl Pauls,
 Mark Hoffman
 
 This is the first OSGi Specification Project call held at Eclipse.
