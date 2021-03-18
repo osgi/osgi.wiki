@@ -1,2 +1,37 @@
 2021-03-17 Call
 
+Attendees:
+BJ Hargrave
+James Hunt
+David Bosschaert
+Tom Watson
+Tim Ward
+Kai Hackbarth
+Ray Augé
+Todor Boev
+Jürgen Albert
+Karl Pauls
+Mark Hoffman
+
+This is the first OSGi Specification Project call held at Eclipse.
+
+BJ opens the meeting.
+
+Question: what do we do with existing OSGi Compendium R8 specs that are in-flight?
+
+We need to create issues for each of these specs in the project which point to where the work is going on.
+
+Requirements, design and API will be done in a branch on the main osgi/osgi repository. 
+Requirements and design will be done in Markdown or Asciidoc files on this branch. People can file PRs on these and they automatically get rendered by github.
+
+[after meeting edit: diagrams can be included via plant uml embedding in either format, see https://github.com/rotty3000/design/blob/rotty3000-patch-1/ditaa.md for an example]
+
+Action for everyone involved in an OSGi R8 compendium spec chapter:
+* create a pointer issue for your spec in flight
+
+
+AOB
+---
+Tom suggests to post an agenda in advance of this meeting going forward.
+
+Meeting finished.
