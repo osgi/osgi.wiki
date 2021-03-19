@@ -1,4 +1,12 @@
-2021-03-17 Call
+# 2021-03-31 Call
+
+Attendees:
+
+----
+Previous minutes
+----
+
+# 2021-03-17 Call
 
 Attendees:
 BJ Hargrave,
@@ -24,14 +32,13 @@ We need to create issues for each of these specs in the project which point to w
 Requirements, design and API will be done in a branch on the main osgi/osgi repository. 
 Requirements and design will be done in Markdown or Asciidoc files on this branch. People can file PRs on these and they automatically get rendered by github.
 
-[after meeting edit: diagrams can be included via plant uml embedding in either format, see https://github.com/rotty3000/design/blob/rotty3000-patch-1/ditaa.md for an example]
+[after meeting edit: diagrams can be included via plant uml embedding in either format, see <https://github.com/rotty3000/design/blob/rotty3000-patch-1/ditaa.md> for an example]
 
 Action for everyone involved in an OSGi R8 compendium spec chapter:
 * create a pointer issue for your spec in flight
 
+### AOB
 
-AOB
----
 Tom suggests to post an agenda in advance of this meeting going forward.
 
 Meeting finished.
