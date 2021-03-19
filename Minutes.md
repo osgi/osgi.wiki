@@ -35,3 +35,7 @@ AOB
 Tom suggests to post an agenda in advance of this meeting going forward.
 
 Meeting finished.
+
+Next meeting: Wednesday October 31st, at 1400 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
