@@ -1,3 +1,7 @@
+# 2021-04-14 Call
+
+Attendees:
+
 # 2021-03-31 Call
 
 Attendees:
@@ -19,15 +23,11 @@ BJ goes through the project plan.
 
 Discussing issues/bugs.
 
-Discussion about Initial Provisioning ( #155 ). General consensus is that this spec does not need to be included in the specs going forward, unless someone requests to bring it back.
+Discussion about Initial Provisioning ( [#155](https://github.com/osgi/osgi/issues/155) ). General consensus is that this spec does not need to be included in the specs going forward, unless someone requests to bring it back.
 
 Next meeting: Wednesday April 14th, at 1500 UTC (correct for your own timezone / daylight saving time)
 
 * Meeting location: https://eclipse.zoom.us/j/93367977807
-
-----
-Previous minutes
-----
 
 # 2021-03-17 Call
 
