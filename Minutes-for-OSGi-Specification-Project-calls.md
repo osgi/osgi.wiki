@@ -19,7 +19,7 @@ BJ goes through the project plan.
 
 Discussing issues/bugs.
 
-Discussion about Initial Provisioning (#155). General consensus is that this spec does not need to be included in the specs going forward, unless someone requests to bring it back.
+Discussion about Initial Provisioning ( #155 ). General consensus is that this spec does not need to be included in the specs going forward, unless someone requests to bring it back.
 
 Next meeting: Wednesday April 14th, at 1500 UTC (correct for your own timezone / daylight saving time)
 
