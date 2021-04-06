@@ -1,6 +1,29 @@
 # 2021-03-31 Call
 
 Attendees:
+BJ Hargrave,
+Kai Hackbarth,
+Tim Ward,
+Ray Augé,
+Jürgen Albert,
+Tom Watson,
+Todor Boev,
+David Bosschaert,
+
+BJ goes through the specification process from the `CONTRIBUTING.md` file.
+
+Discussion of vote rules. -1 votes must be accompanied by an explanation.
+
+BJ goes through the project plan.
+* Add Messaging
+
+Discussing issues/bugs.
+
+Discussion about Initial Provisioning (#155). General consensus is that this spec does not need to be included in the specs going forward, unless someone requests to bring it back.
+
+Next meeting: Wednesday April 14th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 ----
 Previous minutes
