@@ -12,7 +12,7 @@ Ray Augé,
 Jürgen Albert,
 Tom Watson,
 Todor Boev,
-David Bosschaert,
+David Bosschaert
 
 BJ goes through the specification process from the `CONTRIBUTING.md` file.
 
