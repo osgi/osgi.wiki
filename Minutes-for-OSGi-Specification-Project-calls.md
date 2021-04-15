@@ -1,6 +1,45 @@
+# 2021-04-28 Call
+
+Attendees:
+
 # 2021-04-14 Call
 
 Attendees:
+BJ Hargrave,
+James Hunt,
+Tim Ward,
+Ray Augé,
+Jürgen Albert,
+Tom Watson,
+Todor Boev,
+David Bosschaert
+Mark Hoffmann
+
+Discussion about planning for Compendium R8.
+
+BJ put the Messaging work on a new design branch as per the Contribution Guidelines.
+
+The spec that have the design phase finished need 3 issues in the github project:
+
+* one for the spec chapter
+* one for the TCK
+* one for the compliant implementation. For this one the assignee is not necessarily the person doing the work but rather the person ensuring that the work is being done somewhere.
+
+James mentions the Resource Enforcement work. It seems that the requirements for this are done, but no design has been proposed yet. James will start on the technical design for this.
+
+Going through issues relating to Compendium R8
+
+When will we do Compendium R8? Aim for the end of Q3, 2021.
+
+Discussion about the Converter implementation. Currently there are 2 variants of the same implementation: one in Apache Felix and one in OSGi. As it's a util spec, OSGi directly provides the implementation. It would be good to merge these back into 1 implementation as they originate from the same codebase.
+Question arises: if this component becomes part of OSGi@Eclipse, can we release it as often as we like? For example for bugfixes?
+BJ will find out.
+
+BJ created a new Core R9 project and updated the Compendium R8 project.
+
+Next meeting: Wednesday April 28th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 # 2021-03-31 Call
 
