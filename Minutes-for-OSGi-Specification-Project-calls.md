@@ -1,6 +1,42 @@
+# 2021-05-12 Call
+
+Attendees:
+
 # 2021-04-28 Call
 
 Attendees:
+BJ Hargrave,
+Tom Watson,
+Todor Boev,
+Mark Hoffmann,
+Karl Pauls,
+David Bosschaert,
+Ray Augé,
+James Hunt
+
+BJ mentions that Tim Ward is now a committer, as can be seen here: https://projects.eclipse.org/projects/technology.osgi/who
+
+Mark mentions that Stefan Bischof is willing to help with the TCK for the Features Spec. As Stefan is not (yet) a committer, BJ assigned the TCK issue (https://github.com/osgi/osgi/issues/188) to Mark. Stefan can contribute in the usual OpenSource way by filing PRs and issues.
+
+Discussion about how often we can do releases of Technology projects. The Features spec will likely be a technology project and so is the Converter. 
+There are 2 converter implementations that stem from the same origin, the Felix one and the OSGi one. As they were originally the same codebase it's a problem to keep them in sync. It would be nice if we could collapse them to a single project again.
+Question is: how often can we release technology projects?
+BJ says:
+* If the release is a bugfix (i.e. a micro version update) then a lightweight release process can be used. 
+* If the release is a change to the API the spec release process must be used.
+
+Discussion about various issues in https://github.com/osgi/osgi/issues
+
+It looks like the Messaging spec will not yet be ready for Compendium R8, so it's taken off the plan for the moment. 
+
+BJ is pulling together the plan for Compendium R8.
+
+James brings up Resource Enforcement (RFP 189). It looks like this RFP has been voted on and accepted during the OSGi Alliance days. Kai Hackbarth will confirm on the issue: https://github.com/osgi/osgi/issues/194
+James is planning to work on the technical design for this spec in the near future.
+
+Meeting finished. Next meeting: Wednesday May 12th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 # 2021-04-14 Call
 
@@ -12,7 +48,7 @@ Ray Augé,
 Jürgen Albert,
 Tom Watson,
 Todor Boev,
-David Bosschaert
+David Bosschaert,
 Mark Hoffmann
 
 Discussion about planning for Compendium R8.
