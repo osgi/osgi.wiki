@@ -31,4 +31,4 @@ The HTML version of the draft specification is continuously built and available 
 
 ## Release Review
 
-The project plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
+The project team plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
