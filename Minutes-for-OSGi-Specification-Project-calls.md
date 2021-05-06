@@ -18,9 +18,9 @@ BJ mentions that Tim Ward is now a committer, as can be seen here: https://proje
 
 Mark mentions that Stefan Bischof is willing to help with the TCK for the Features Spec. As Stefan is not (yet) a committer, BJ assigned the TCK issue (https://github.com/osgi/osgi/issues/188) to Mark. Stefan can contribute in the usual OpenSource way by filing PRs and issues.
 
-Discussion about how often we can do releases of Technology projects. The Features spec will likely be a technology project and so is the Converter. 
+Discussion about how often we can do releases of artifacts.
 There are 2 converter implementations that stem from the same origin, the Felix one and the OSGi one. As they were originally the same codebase it's a problem to keep them in sync. It would be nice if we could collapse them to a single project again.
-Question is: how often can we release technology projects?
+Question is: how often can we release artifacts?
 BJ says:
 * If the release is a bugfix (i.e. a micro version update) then a lightweight release process can be used. 
 * If the release is a change to the API the spec release process must be used.
