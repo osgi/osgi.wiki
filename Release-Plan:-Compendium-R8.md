@@ -27,6 +27,8 @@ Compendium R8 is currently [continuously built](https://github.com/osgi/osgi/act
 
 Snapshot API artifacts are also continuously released to <https://oss.sonatype.org/content/repositories/snapshots/> under the `org.osgi` group id. All artifacts of a CI build are available in the build artifact named `OSGi-Generated-Repo`.
 
+The HTML version of the draft specification is continuously built and available at <https://osgi.github.io/osgi/cmpn/>.
+
 ## Release Review
 
 The project plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
