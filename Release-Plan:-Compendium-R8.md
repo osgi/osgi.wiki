@@ -1,4 +1,6 @@
-This is the release plan for Compendium Release 8 (R8).
+This is the Release Plan for Compendium Release 8 (R8).
+
+## Content Plan
 
 [Project Board](https://github.com/osgi/osgi/projects/1)
 
@@ -9,11 +11,24 @@ This is the release plan for Compendium Release 8 (R8).
   * Typed Event Service Specification - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
 
 * Minor version updates
-  * Declarative Services Specification 1.5
-    * Condition support
-    * `AnyService` support
+  * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
+    * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
+    * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
     * `Optional` support for field and constructor injection
 
 * Other updates
   * Bug fixes and clarifications including errata fixes
+
+
+## Milestone Builds
+
+Compendium R8 is currently continuously built in OSGi Specification Project's GitHub repo. See <https://github.com/osgi/osgi/actions/workflows/cibuild.yml>.
+
+Snapshot API artifacts are also continuously released to <https://oss.sonatype.org/content/repositories/snapshots/> under the `org.osgi` group id. All artifacts of a CI build are release as a build artifact named `OSGi-Generated-Repo`.
+
+## Progress Reviews
+
+
+
+## Release Review
 
