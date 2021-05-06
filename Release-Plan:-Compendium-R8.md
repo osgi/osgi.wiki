@@ -25,7 +25,7 @@ This is the Release Plan for Compendium Release 8 (R8).
 
 Compendium R8 is currently continuously built in OSGi Specification Project's GitHub repo. See <https://github.com/osgi/osgi/actions/workflows/cibuild.yml>.
 
-Snapshot API artifacts are also continuously released to <https://oss.sonatype.org/content/repositories/snapshots/> under the `org.osgi` group id. All artifacts of a CI build are release as a build artifact named `OSGi-Generated-Repo`.
+Snapshot API artifacts are also continuously released to <https://oss.sonatype.org/content/repositories/snapshots/> under the `org.osgi` group id. All artifacts of a CI build are available in the build artifact named `OSGi-Generated-Repo`.
 
 ## Release Review
 
