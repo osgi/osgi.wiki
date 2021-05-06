@@ -17,6 +17,7 @@ This is the Release Plan for Compendium Release 8 (R8).
     * `Optional` support for field and constructor injection
 
 * Other updates
+  * Removal of Initial Provisioning Specification - [tracking issue](https://github.com/osgi/osgi/issues/155)
   * Bug fixes and clarifications including errata fixes
 
 
@@ -26,9 +27,6 @@ Compendium R8 is currently continuously built in OSGi Specification Project's Gi
 
 Snapshot API artifacts are also continuously released to <https://oss.sonatype.org/content/repositories/snapshots/> under the `org.osgi` group id. All artifacts of a CI build are release as a build artifact named `OSGi-Generated-Repo`.
 
-## Progress Reviews
-
-
-
 ## Release Review
 
+The project plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
