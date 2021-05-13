@@ -1,6 +1,43 @@
+# 2021-05-26 Call
+
+Attendees:
+
 # 2021-05-12 Call
 
 Attendees:
+BJ Hargrave,
+Tom Watson,
+James Hunt,
+Jürgen Albert,
+Ray Augé,
+David Bosschaert,
+Todor Boev,
+Mark Hoffmann,
+Kai Hackbarth,
+Karl Pauls
+
+BJ goes throught the R8 Compendium plan: https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8
+
+Jürgen says that he would like to get the Condition Factory Spec in there too.
+It's currently not in the plan because the design phase has not yet completed, but it's still fine to make progress on that spec. If it turns out to be ready in time it might be possible to add it to the release.
+
+Concern about the Typed Event Spec. There is a spec chapter and there is an implementation at Apache Aries https://github.com/apache/aries-typedevent however it's unclear if this is all up to date and whether there is anyone who will work on the TCK. Tim is not on the call, BJ will contact Tim.
+
+Target is to complete specwork (which includes Impl and TCK) by September 13, 2021.
+
+Discussion about how to handle releasing compatible implementations from opensource communities like Apache and Eclipse for a spec that is not yet released. The Eclipse process requires there to be a compatible implementation. At least some communities (for example Apache Felix) have a rule that it cannot release component for non-finalized OSGi specifications. So this is a circular dependency that needs to be solved.
+
+BJ: a snapshot release as is done by open source projects is not suitable as it's not permanent. It would be best if the opensource community could do milestone releases for non-final specs. These would be permanent and can then be used for the compatible implementation condition at Eclipse.
+
+We should propose this to the respective opensource communities where implementations are done.
+
+Discussion about various bugs/issues.
+
+James brings up Resource Enforcer spec work. Kai did not yet confirm that the requirements vote during the OSGi days had completed. Kai has left the call already. BJ will ping Kai.
+
+Meeting finished. Next meeting: Wednesday May 26th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 # 2021-04-28 Call
 
