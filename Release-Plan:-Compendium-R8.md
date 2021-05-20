@@ -31,11 +31,11 @@ This is the Release Plan for Compendium Release 8 (R8).
     * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
     * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
     * `Optional` support for field and constructor injection
-  * Promises Specification 1.2
+  * Promises Specification 1.2 - [draft specification](https://osgi.github.io/osgi/cmpn/util.promise.html)
     * Integration with Java 8 CompletionStage/CompletableFuture
     * PromiseFactory options to require callbacks on executor threads
     * PromiseFactory method to create a new Promise resolved with a specified Promise
-  * Log Stream Provider Service Specification 1.0
+  * Log Stream Provider Service Specification 1.0 - [draft specification](https://osgi.github.io/osgi/cmpn/service.log.stream.html)
     * Separated out of the Log Service Specification (which was moved into Core R8)
 
 * Other updates
