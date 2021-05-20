@@ -4,17 +4,39 @@ This is the Release Plan for Compendium Release 8 (R8).
 
 [Project Board](https://github.com/osgi/osgi/projects/1)
 
-* Three new specifications:
+* New specifications:
 
   * Service Layer API for oneM2M - [tracking issue](https://github.com/osgi/osgi/issues/167) [draft specification](https://osgi.github.io/osgi/cmpn/service.onem2m.html)
   * Features Specification - [tracking issue](https://github.com/osgi/osgi/issues/186) [draft specification](https://osgi.github.io/osgi/cmpn/util.features.html)
   * Typed Event Service Specification - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
+
+* Existing specifications added unchanged from Enterprise R7 and Residential R6
+
+  * CDI Integration Specification
+  * Service Layer API for oneM2M™
+  * Residential Device Management Tree Specification
+  * TR-157 Amendment 3 Software Module Guidelines
+  * TR069 Connector Service Specification
+  * Device Service Specification for EnOcean™ Technology
+  * Device Abstraction Layer Specification
+  * Device Abstraction Layer Functions Specification
+  * Network Interface Information Service Specification
+  * Resource Monitoring Specification
+  * USB Information Device Category Specification
+  * Serial Device Service Specification
+  * Device Service Specification for ZigBee™ Technology
 
 * Minor version updates
   * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
     * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
     * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
     * `Optional` support for field and constructor injection
+  * Promises Specification 1.2
+    * Integration with Java 8 CompletionStage/CompletableFuture
+    * PromiseFactory options to require callbacks on executor threads
+    * PromiseFactory method to create a new Promise resolved with a specified Promise
+  * Log Stream Provider Service Specification 1.0
+    * Separated out of the Log Service Specification (which was moved into Core R8)
 
 * Other updates
   * Removal of Initial Provisioning Specification - [tracking issue](https://github.com/osgi/osgi/issues/155)
