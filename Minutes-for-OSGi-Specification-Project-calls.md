@@ -1,6 +1,31 @@
+# 2021-06-09 Call
+
+Attendees:
+
 # 2021-05-26 Call
 
 Attendees:
+BJ Hargrave,
+David Bosschaert,
+James Hunt,
+Tom Watson,
+Tim Ward,
+Todor Boev,
+Jürgen Albert,
+Kai Hackbarth
+
+Discussion about Typesafe Events. Will it be ready for the R8 Compendium Release?
+Tim: yes and Data in Motion will be helping with the TCK.
+
+David asks about the process for contributing the Converter implementation from Felix.
+The Felix community is happy for the Converter to live on in the OSGi codebase.
+BJ/Tom: create a PR first, then request a CQ from Eclipse Legal.
+
+Discussion about various bugs/issues.
+
+Meeting finished. Next meeting: Wednesday June 9th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 # 2021-05-12 Call
 
