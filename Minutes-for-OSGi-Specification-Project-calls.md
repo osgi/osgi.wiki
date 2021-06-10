@@ -25,7 +25,7 @@ BJ outlines that supporting a feature in Java 17 will require a rethink on how w
 Tim and others have some ideas on how this could be done.
 BJ we'll have this problem too when we are going to support newer versions of Jakarta EE.
 It seems that supporting multiple JRE versions in the TCK is a problem we'll have to solve in any case.
-For records support in the converter: this is a bigger issue that should be looked at holistically (events, DTOs, injection in addition to the converter). #108
+For records support in the converter: this is a bigger issue that should be looked at holistically (events, DTOs, injection in addition to the converter). [#108](https://github.com/osgi/osgi/issues/108)
 
 BJ mentions that cmpn has some flaky tests, that prevent us from having a clean CI/CD run.
 BJ will create issues for the suites that need stabilisation.
