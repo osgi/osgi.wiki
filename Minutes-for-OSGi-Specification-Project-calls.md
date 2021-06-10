@@ -1,6 +1,44 @@
+# 2021-06-23 Call
+
+Attendees:
+
 # 2021-06-09 Call
 
 Attendees:
+BJ Hargrave,
+David Bosschaert,
+Tim Ward,
+Jürgen Albert,
+Mark Hoffmann,
+Stefan Bischof,
+Vladimir Nikolov,
+Raymond Augé,
+Karl Pauls
+
+BJ has a clash at the start of the meeting. We are waiting with the main meeting until BJ is available.
+
+Vladimir mentions that he intends to pursue the Resource Enforcement work as soon as he has time, but starting on a design document.
+
+As we are going to do a Converter 1.1 spec, will we make other changes to it too?
+David: perhaps support Records that are now in Java 17. 
+BJ outlines that supporting a feature in Java 17 will require a rethink on how we run the TCK as the TCK is normally run with Java 8.
+Tim and others have some ideas on how this could be done.
+BJ we'll have this problem too when we are going to support newer versions of Jakarta EE.
+It seems that supporting multiple JRE versions in the TCK is a problem we'll have to solve in any case.
+For records support in the converter: this is a bigger issue that should be looked at holistically (events, DTOs, injection in addition to the converter). #108
+
+BJ mentions that cmpn has some flaky tests, that prevent us from having a clean CI/CD run.
+BJ will create issues for the suites that need stabilisation.
+
+BJ goes through the release plan.
+
+BJ mentions that the TCK license is being discussed by the steering committee.
+
+BJ mentions that he is looking into pushing the Core R8 release through the Eclipse Release Process. Partly as an exercise, but also because this is required if OSGi ever needs to do a patch release on any of the components.
+
+Meeting finished. Next meeting: Wednesday June 23th, at 1500 UTC (correct for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
 
 # 2021-05-26 Call
 
