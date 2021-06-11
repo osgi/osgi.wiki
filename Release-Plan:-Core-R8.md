@@ -3,7 +3,7 @@ This is the Release Plan for the specifications in Core Release 8 (R8).
 ## Content Plan
 
 This is a re-release of specifications which were finalized and released by the former OSGi Alliance.
-This release is just a re-release under the Eclipse Foundation Specification Process so that the existing released specifications are also released under the Eclipse Foundation Specification Process to enable service released if necessary.
+This release is just a re-release under the Eclipse Foundation Specification Process so that the existing released specifications are also released under the Eclipse Foundation Specification Process to enable service releases if necessary.
 
 * Existing specifications added unchanged
 
