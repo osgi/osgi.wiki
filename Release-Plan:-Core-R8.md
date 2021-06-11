@@ -7,7 +7,7 @@ This release is just a re-release under the Eclipse Foundation Specification Pro
 
 * Existing specifications added unchanged
 
-  * Framework Specification 1.10
+  * Framework 1.10
     * Security Layer
     * Module Layer
     * Life Cycle Layer
