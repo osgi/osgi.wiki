@@ -34,3 +34,13 @@ This release is just a re-release under the Eclipse Foundation Specification Pro
 ## Release Review
 
 The project team is ready to commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
+
+## Release Plan Review Ballot
+
+The Specification Committee Ballot will conclude on 2021-06-18.
+
+| Representative | Representative for: | Vote |
+| -- | -- | -- |
+| Ray Augé | Participant Members | +1 |
+| BJ Hargrave | IBM | +1 |
+|  | Total | 2 |
