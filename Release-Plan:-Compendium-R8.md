@@ -6,25 +6,24 @@ This is the Release Plan for Compendium Release 8 (R8).
 
 * New specifications:
 
-  * Service Layer API for oneM2M - [tracking issue](https://github.com/osgi/osgi/issues/167) [draft specification](https://osgi.github.io/osgi/cmpn/service.onem2m.html)
-  * Features Specification - [tracking issue](https://github.com/osgi/osgi/issues/186) [draft specification](https://osgi.github.io/osgi/cmpn/util.features.html)
-  * Typed Event Service Specification - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
+  * Service Layer API for oneM2M™ 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/167) [draft specification](https://osgi.github.io/osgi/cmpn/service.onem2m.html)
+  * Features Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/186) [draft specification](https://osgi.github.io/osgi/cmpn/util.features.html)
+  * Typed Event Service Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
 
-  * CDI Integration Specification
-  * Service Layer API for oneM2M™
-  * Residential Device Management Tree Specification
-  * TR-157 Amendment 3 Software Module Guidelines
-  * TR069 Connector Service Specification
-  * Device Service Specification for EnOcean™ Technology
-  * Device Abstraction Layer Specification
-  * Device Abstraction Layer Functions Specification
-  * Network Interface Information Service Specification
-  * Resource Monitoring Specification
-  * USB Information Device Category Specification
-  * Serial Device Service Specification
-  * Device Service Specification for ZigBee™ Technology
+  * CDI Integration Specification 1.0
+  * Residential Device Management Tree Specification 1.0
+  * TR-157 Amendment 3 Software Module Guidelines 1.0
+  * TR069 Connector Service Specification 1.0
+  * Device Service Specification for EnOcean™ Technology 1.0
+  * Device Abstraction Layer Specification 1.0
+  * Device Abstraction Layer Functions Specification 1.0
+  * Network Interface Information Service Specification 1.0
+  * Resource Monitoring Specification 1.0
+  * USB Information Device Category Specification 1.0
+  * Serial Device Service Specification 1.0
+  * Device Service Specification for ZigBee™ Technology 1.0
 
 * Minor version updates
   * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
