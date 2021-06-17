@@ -47,4 +47,5 @@ The Specification Committee Ballot will conclude on 2021-06-18.
 | David Bosschaert | Participant Members | +1 |
 | Tim Ward | Committer Members | +1 |
 | Kai Hackbarth | Bosch | +1 |
-|  | Total | 6 |
+| James Hunt | aicas | +1 |
+|  | Total | 7 |
