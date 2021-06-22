@@ -37,7 +37,7 @@ The project team is ready to commence the [Release review](https://www.eclipse.o
 
 ## Release Plan Review Ballot
 
-The Specification Committee Ballot will conclude on 2021-06-18.
+The Specification Committee Ballot concluded on 2021-06-18.
 
 | Representative | Representative for: | Vote |
 | -- | -- | -- |
