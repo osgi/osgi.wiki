@@ -56,4 +56,6 @@ The Specification Committee Ballot concludes on 2021-07-01.
 
 | Representative | Representative for: | Vote |
 | -- | -- | -- |
-|  | Total | 0 |
+| Ray Augé | Participant Members | +1 |
+| BJ Hargrave | IBM | +1 |
+|  | Total | 2 |
