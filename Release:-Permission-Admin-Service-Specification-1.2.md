@@ -4,7 +4,7 @@ In the Framework, a bundle can have a single set of permissions. These permissio
 
 The policy of providing the permissions to the bundle should be delegated to a Management Agent. For this reason, the Framework provides the Permission Admin service so that a Management Agent can administrate the permissions of a bundle and provide defaults for all bundles. 
 
-* Release Record
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.2-permission-admin-service)
 
 * [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
