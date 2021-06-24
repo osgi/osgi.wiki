@@ -6,7 +6,7 @@ Therefore, this service hook specification provides a number of new mechanisms t
 
 However, the service hooks provide a more symmetric model for service based programming that can act as a multiplier for the framework. The basic framework provides a powerful service engine and this specification allows a bundle to interact with this service engine 
 
-* Release Record
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.1-service-hook-service)
 
 * [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
