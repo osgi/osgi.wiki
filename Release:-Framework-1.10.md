@@ -4,13 +4,15 @@ The Framework forms the core of the OSGi Specifications. It provides a general-p
 
 * Release Record
 
-* Specification Document (PDF)
+* [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
-* Specification Document (HTML)
+* [Specification Document (Core Release 8 HTML)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0-html.zip)
 
-* Javadoc
+* [Framework Javadoc](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/org.osgi.framework/1.10.0/org.osgi.framework-1.10.0-javadoc.jar)
 
-* TCK
+* [Resource Javadoc](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/org.osgi.resource/1.0.1/org.osgi.resource-1.0.1-javadoc.jar)
+
+* [TCK](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/osgi.tck.core/8.0.0/osgi.tck.core-8.0.0.jar)
 
 * API
   * [org.osgi:org.osgi.framework:1.10.0](https://search.maven.org/remotecontent?filepath=org/osgi/org.osgi.framework/1.10.0/org.osgi.framework-1.10.0.jar)
