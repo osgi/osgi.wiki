@@ -8,8 +8,6 @@ The OSGi security model is based on the powerful and flexible Java security arch
 
 * [Specification Document (Core Release 8 HTML zip)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0-html.zip)
 
-* [Javadoc](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/org.osgi.service.condpermadmin/1.1.2/org.osgi.service.condpermadmin-1.1.2-javadoc.jar)
-
 * [TCK](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/osgi.tck.core/8.0.0/osgi.tck.core-8.0.0.jar)
 
 * API
