@@ -8,10 +8,6 @@ The Framework forms the core of the OSGi Specifications. It provides a general-p
 
 * [Specification Document (Core Release 8 HTML zip)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0-html.zip)
 
-* [Framework Javadoc](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/org.osgi.framework/1.10.0/org.osgi.framework-1.10.0-javadoc.jar)
-
-* [Resource Javadoc](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/org.osgi.resource/1.0.1/org.osgi.resource-1.0.1-javadoc.jar)
-
 * [TCK](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/osgi.tck.core/8.0.0/osgi.tck.core-8.0.0.jar)
 
 * API
