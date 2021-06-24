@@ -2,7 +2,7 @@
 
 The Framework forms the core of the OSGi Specifications. It provides a general-purpose, secure, and managed Java framework that supports the deployment of extensible and downloadable applications known as bundles. 
 
-* Release Record
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.10-framework)
 
 * [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
