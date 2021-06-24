@@ -2,7 +2,7 @@
 
 This specification defines Data Transfer Objects for OSGi in general and well as specific Data Transfer Objects for the Core specifications. Other OSGi specifications may be updated over time to define Data Transfer Objects specific to their domain. 
 
-* Release Record
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.1-data-transfer-objects)
 
 * [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
