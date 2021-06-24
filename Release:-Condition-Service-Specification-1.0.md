@@ -2,7 +2,7 @@
 
 The Condition Service Specification simply provides a specified service to signal such conditions. With this, other specifications and users have a known service to listen for such conditions. 
 
-* Release Record
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.0-condition-service)
 
 * [Specification Document (Core Release 8 PDF)](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/osgi.core-8.0.0.pdf)
 
