@@ -11,6 +11,8 @@ Welcome to the OSGi wiki!
 
 ## Releases
 
+### Core R8
+
 * [Framework 1.10](https://github.com/osgi/osgi/wiki/Release:-Framework-1.10)
 * [Conditional Permission Admin Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Conditional-Permission-Admin-Service-Specification-1.1)
 * [Permission Admin Service Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Permission-Admin-Service-Specification-1.2)
