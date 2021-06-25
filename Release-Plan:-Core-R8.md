@@ -59,4 +59,7 @@ The Specification Committee Ballot concludes on 2021-07-01.
 | Ray Augé | Participant Members | +1 |
 | BJ Hargrave | IBM | +1 |
 | David Bosschaert | Participant Members | +1 |
-|  | Total | 3 |
+| Kai Hackbarth | Bosch | +1 |
+| Jürgen Albert | Data in Motion | +1 |
+| Tim Ward | Committer Members | +1 |
+|  | Total | 6 |
