@@ -1,6 +1,33 @@
 # 2021-06-23 Call
 
 Attendees:
+BJ Hargrave,
+Kai Hackbarth,
+Mark Hoffmann,
+Stefan Bischof,
+Tom Watson,
+David Bosschaert,
+Tim Ward,
+Raymond Augé,
+Karl Pauls,
+James Hunt,
+Todor Boev,
+Jürgen Albert
+
+BJ talks about doing the Core R8 release in Eclipse.
+BJ walks through the wiki that outline what will be released.
+
+Main change will be the license. The existing R8 release artifacts already in Maven Central don't need to be updated.
+
+Going through the Compendium R8 project plan.
+
+Going through the PRs in the project.
+Discussion about requirements and capabilities for the features spec and other issues/PRs in relation to this.
+
+Regular CT failures are assigned to individuals to fix.
+
+Meeting finished.
+
 
 # 2021-06-09 Call
 
