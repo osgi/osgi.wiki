@@ -62,4 +62,5 @@ The Specification Committee Ballot concludes on 2021-07-01.
 | Kai Hackbarth | Bosch | +1 |
 | Jürgen Albert | Data in Motion | +1 |
 | Tim Ward | Committer Members | +1 |
-|  | Total | 6 |
+| James Hunt | aicas | +1 |
+|  | Total | 7 |
