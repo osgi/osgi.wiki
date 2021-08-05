@@ -1,3 +1,33 @@
+# 2021-08-04 Call
+
+Attendees:
+BJ Hargrave,
+Stefan Bischof,
+Tom Watson,
+David Bosschaert,
+Tim Ward,
+Raymond Augé,
+Jürgen Albert
+
+BJ goes over the core R8 release.
+* All process for it is done
+* The artifacts and website need to be updated
+
+Compendium released aimed for September 13, 2021
+
+Discussion about the release process when a compatible implementation is an external opensource implementation. For this we will need to make a milestone release API into Maven central and then do a milestone implementation release based on that. Snapshot releases are not good as they are not persistent.
+
+Tom will talk to the Felix community about this. Hopefully Aries and Sling (where the process isn't as strictly defined) will follow what is being discussed for Felix.
+
+Discussion about Features.
+* David to create an issue about immutable maps
+* David to check that extensions throw the appropriate exception when they are approached with the wrong kind
+
+Aim to have the API RC/Milestone builds by the end of August.
+
+Discussion about Type Safe events. 
+
+
 # 2021-06-23 Call
 
 Attendees:
