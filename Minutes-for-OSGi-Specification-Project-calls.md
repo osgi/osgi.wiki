@@ -1,3 +1,5 @@
+[Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
+
 # 2021-08-04 Call
 
 Attendees:
