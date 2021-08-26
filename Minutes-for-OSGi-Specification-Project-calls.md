@@ -1,5 +1,33 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-08-25 Call
+
+Attendees:
+BJ Hargrave,
+Stefan Bischof,
+Tom Watson,
+David Bosschaert,
+Tim Ward,
+Raymond Augé,
+
+BJ: we are in Compendium R8 rampdown. All APIs should be finished by Monday. There will be an API RC build on Monday that compatible implementations can use (so they don't need to use snapshots).
+
+Tom discussed this with the Felix community and there is no problem with using Milestone API builds.
+
+Compatible implementations (such as Aries Type Safe Events, Felix Features, Felix SCR) can do milestone builds next week.
+
+Stefan is planning to complete the Features and Type Safe Events TCKs by the end of this week. 
+
+All materials for spec, implementation and TCKs need to be ready by September 10, for a planned September 13 release creation, which will be submitted for review and vote.
+
+Tim + David need to review the new TCKs.
+
+Main risk right now are the intermittent test failures in the pre-existing TCKs. Issues have been created for these and assigned. These need to be fixed before we can do a release.
+
+Meeting finished. Next meeting: Wednesday September 8th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
 # 2021-08-04 Call
 
 Attendees:
@@ -29,6 +57,7 @@ Aim to have the API RC/Milestone builds by the end of August.
 
 Discussion about Type Safe events. 
 
+Meeting finished. 
 
 # 2021-06-23 Call
 
