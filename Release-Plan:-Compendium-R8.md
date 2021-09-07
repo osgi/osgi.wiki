@@ -50,6 +50,8 @@ Snapshot API artifacts are also continuously released to <https://oss.sonatype.o
 
 The HTML version of the draft specification is continuously built and available at <https://osgi.github.io/osgi/cmpn/>.
 
+RC artifacts of the new and updated API jars will be released to Maven Central to enable the compatible implementations to use these API artifacts to build and release RC/Milestone artifacts to Maven Central for our build to consume as the compatible implementations.
+
 ## Release Review
 
 The project team plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
