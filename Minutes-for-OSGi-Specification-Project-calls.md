@@ -1,5 +1,44 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-09-08 Call
+
+Attendees:
+BJ Hargrave,
+David Bosschaert,
+Jürgen Albert
+Mark Hoffmann,
+Stefan Bischof,
+JB Onofré,
+Raymond Augé,
+Tom Watson,
+Tim Ward
+
+BJ starts the meeting.
+
+Stefan: should spec implementations embed the OSGi API or not?
+
+BJ: in the past that was the recommendation because of the fat cmpn.jar, but nowadays we have the individual spec API jars in Maven Central so that means they should be used instead of embedding.
+
+JB Onofré: will we still publish the fat cmpn.jar then? What would be the use for it?
+
+There doesn't seem to be a good use for the fat API jar any more, so decision was made to no longer produce it.
+
+Discussion about how to make sure that you get the Configuration Admin service if you just reference its API. 
+
+This should be done by requiring `osgi.service` or `osgi.implementation` capabilities.
+
+Jürgen says that the Felix Configurator implementation may be missing that for ConfigAdmin.
+
+
+Discussion about spurious TCK failures and how to address them.
+
+
+For Compendium R8 we're almost there, but there is still som work to be done. Well check the status again at the next call.
+
+Meeting finished. Next meeting: Wednesday September 15th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
 # 2021-08-25 Call
 
 Attendees:
@@ -8,7 +47,7 @@ Stefan Bischof,
 Tom Watson,
 David Bosschaert,
 Tim Ward,
-Raymond Augé,
+Raymond Augé
 
 BJ: we are in Compendium R8 rampdown. All APIs should be finished by Monday. There will be an API RC build on Monday that compatible implementations can use (so they don't need to use snapshots).
 
