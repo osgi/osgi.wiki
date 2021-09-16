@@ -1,5 +1,42 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-09-15 Call
+
+Attendees:
+BJ Hargrave,
+Raymond Augé,
+David Bosschaert,
+Jürgen Albert,
+Stefan Bischof,
+Tom Watson,
+Tim Ward
+
+Tim has updated Aries RSA to more reliably pass the TCK. He has reimplemented the discovery component for this.
+
+BJ: we need a release before we can pick it up.
+
+Tim asks for help on the release by someone more involved in the project. David will ask Christian to see if he can help doing the release.
+
+Discussion about the ConfigAdmin TCK tests. These still don't pass consistently. Tom/Anjum will look into it.
+
+Features Impl/TCK and spec are done.
+
+Typesafe events Impl/TCK and spec are done.
+
+We are almost done with the Compendium R8 work. Only a few issues remaining.
+
+Once we are done the Eclipse Processes tell us to go through a release review. For example for Core R8 it looked like this: https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/72
+
+The release plan for Compendium R8 is: https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8
+
+BJ walks through the release process.
+
+We'll check the progress again next week.
+
+Meeting finished. Next meeting: Wednesday September 22th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/81874895496
+
 # 2021-09-08 Call
 
 Attendees:
