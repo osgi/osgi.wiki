@@ -1,5 +1,33 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-09-22 Call
+
+Because not everyone could attend the Zoom call, this one was initially held over Slack instead: https://osgiwg.slack.com/archives/C1X4E3MDY
+
+Attendees:
+BJ Hargrave,
+Raymond Augé,
+David Bosschaert,
+Tom Watson,
+Tim Ward,
+Mark Hoffmann,
+Stefan Bischof
+
+* CM issues are fixed
+* RSA issues are much improved. Aries RSA 1.16.1 is released which should contain the fixes. Tim has also made an improvement to the RSA TCK .
+
+At this point we switch to the Zoom call.
+
+BJ mentions that he found some typos in the Javadoc of the new specs. He is preparing a PR for that.
+
+BJ also mentions that he is going to change the Maven scope of the annotations jars to 'compile' for a better build-time experience (less warnings). Lesson from this effort: it's not a good idea to use Enum types in these annotations.
+
+Once this work is merged we should be ready for Compendium R8.
+
+Meeting finished. Next meeting: Wednesday September 29th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
 # 2021-09-15 Call
 
 Attendees:
