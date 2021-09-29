@@ -1,5 +1,30 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-09-29 Call
+
+Attendees:
+BJ Hargrave,
+Raymond Augé,
+David Bosschaert,
+Tom Watson,
+Stefan Bischof
+
+Scott Lewis has been working on making ECF ready to be RSA implementation for the OSGi TCK build. 
+Tim's changes have fixed Aries RSA good enough that it generally passes. 
+As switching implementations just before the release is risky we should prepare Compendium R8 with the current RSA implementation and then switch to ECF right after when it's done.
+
+BJ has made a number of changes and fixes to the build.
+
+BJ has also made a number of fixes to the Typed Event and Features specifications.
+
+All Compendium R8 work is done.
+
+Next step: BJ will create a Compendium R8 build and stage it. Then the spec project can vote on it.
+
+Meeting finished. Next meeting: Wednesday October 13th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
 # 2021-09-22 Call
 
 Because not everyone could attend the Zoom call, this one was initially held over Slack instead: https://osgiwg.slack.com/archives/C1X4E3MDY
