@@ -27,3 +27,7 @@ Welcome to the OSGi wiki!
 * [Connect Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Connect-Specification-1.0)
 * [Log Service Specification 1.5](https://github.com/osgi/osgi/wiki/Release:-Log-Service-Specification-1.5)
 * [Tracker Specification 1.5](https://github.com/osgi/osgi/wiki/Release:-Tracker-Specification-1.5)
+
+### Compendium Release 8
+
+* 
