@@ -10,8 +10,10 @@ This is the Release Plan for Compendium Release 8 (R8).
   * Features Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/186) [draft specification](https://osgi.github.io/osgi/cmpn/util.features.html)
   * Typed Event Service Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
 
-* Existing specifications added unchanged from Enterprise R7 and Residential R6
+* Existing specifications unchanged from Compendium R7
+  * [Http Service Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Http-Service-Specification-1.2)
 
+* Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
   * Residential Device Management Tree Specification 1.0
   * TR-157 Amendment 3 Software Module Guidelines 1.0
