@@ -12,6 +12,7 @@ This is the Release Plan for Compendium Release 8 (R8).
 
 * Existing specifications unchanged from Compendium R7
   * [Http Service Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Http-Service-Specification-1.2)
+  * [Device Access Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Device-Access-Specification-1.1)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
