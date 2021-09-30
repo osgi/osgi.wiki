@@ -52,10 +52,6 @@ The HTML version of the draft specification is continuously built and available 
 
 RC artifacts of the new and updated API jars will be released to Maven Central to enable the compatible implementations to use these API artifacts to build and release RC/Milestone artifacts to Maven Central for our build to consume as the compatible implementations.
 
-## Release Review
-
-The project team plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
-
 ## Release Plan Review Ballot
 
 The Specification Committee Ballot concluded successfully on 2021-05-31 with the following results.
@@ -68,3 +64,7 @@ The Specification Committee Ballot concluded successfully on 2021-05-31 with the
 | BJ Hargrave | IBM | +1 |
 | Jürgen Albert | Data in Motion | +1 |
 |  | Total | 5 |
+
+## Release Review
+
+The project team plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
