@@ -4,14 +4,14 @@ Java Servlet support.
 
 * [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.0-http-service)
 
-* [Specification Document (Compendium Release 8 PDF)](https://github.com/osgi/materials/raw/706e9360ee7e3bfb7474d5e10bcac962723dd406/Compendium%20Release%208/osgi.cmpn-8.0.0.pdf)
+* [Specification Document (Compendium Release 8 PDF)](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/osgi.cmpn-8.0.0.pdf)
 
-* [Specification Document (Compendium Release 8 HTML zip)](https://github.com/osgi/materials/raw/706e9360ee7e3bfb7474d5e10bcac962723dd406/Compendium%20Release%208/osgi.cmpn-8.0.0-html.zip)
+* [Specification Document (Compendium Release 8 HTML zip)](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/osgi.cmpn-8.0.0-html.zip)
 
-* [TCK](https://github.com/osgi/materials/raw/706e9360ee7e3bfb7474d5e10bcac962723dd406/Compendium%20Release%208/repo/org/osgi/osgi.tck.cmpn/8.0.0/osgi.tck.cmpn-8.0.0.jar)
+* [TCK](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/osgi.tck.cmpn/8.0.0/osgi.tck.cmpn-8.0.0.jar)
 
 * API
-  * [org.osgi:org.osgi.service.http:1.2.2](https://github.com/osgi/materials/raw/706e9360ee7e3bfb7474d5e10bcac962723dd406/Compendium%20Release%208/repo/org/osgi/org.osgi.service.http/1.2.2/org.osgi.service.http-1.2.2.jar)
+  * [org.osgi:org.osgi.service.http:1.2.2](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.service.http/1.2.2/org.osgi.service.http-1.2.2.jar)
 
 ## Compatible Implementations
 
