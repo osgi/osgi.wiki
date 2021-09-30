@@ -15,7 +15,7 @@ Java Servlet support.
 
 ## Compatible Implementations
 
-* Eclipse Equinox Framework 3.16.200
+* Apache Felix Http 4.1.8
   * [org.apache.felix:org.apache.felix.http.jetty:4.1.8](https://search.maven.org/remotecontent?filepath=org/apache/felix/org.apache.felix.http.jetty/4.1.8/org.apache.felix.http.jetty-4.1.8.jar)
 
 
