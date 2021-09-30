@@ -5,10 +5,21 @@ This is the Release Plan for Compendium Release 8 (R8).
 [Project Board](https://github.com/osgi/osgi/projects/1)
 
 * New specifications:
-
   * Service Layer API for oneM2M™ 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/167) [draft specification](https://osgi.github.io/osgi/cmpn/service.onem2m.html)
   * Features Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/186) [draft specification](https://osgi.github.io/osgi/cmpn/util.features.html)
   * Typed Event Service Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
+
+* Existing specifications with updates
+  * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
+    * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
+    * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
+    * `Optional` support for field and constructor injection
+  * Promises Specification 1.2 - [draft specification](https://osgi.github.io/osgi/cmpn/util.promise.html)
+    * Support for creating a Promise resolved by a CompletionStage and creating a CompletionStage resolved by a Promise
+    * PromiseFactory options to require callbacks on executor threads
+    * PromiseFactory method to create a new Promise resolved with a specified Promise
+  * Log Stream Provider Service Specification 1.0 - [draft specification](https://osgi.github.io/osgi/cmpn/service.log.stream.html)
+    * Separated out of the Log Service Specification (which was moved into Core R8)
 
 * Existing specifications unchanged from Compendium R7
   * [Http Service Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Http-Service-Specification-1.2)
@@ -29,18 +40,6 @@ This is the Release Plan for Compendium Release 8 (R8).
   * USB Information Device Category Specification 1.0
   * Serial Device Service Specification 1.0
   * Device Service Specification for ZigBee™ Technology 1.0
-
-* Minor version updates
-  * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
-    * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
-    * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
-    * `Optional` support for field and constructor injection
-  * Promises Specification 1.2 - [draft specification](https://osgi.github.io/osgi/cmpn/util.promise.html)
-    * Support for creating a Promise resolved by a CompletionStage and creating a CompletionStage resolved by a Promise
-    * PromiseFactory options to require callbacks on executor threads
-    * PromiseFactory method to create a new Promise resolved with a specified Promise
-  * Log Stream Provider Service Specification 1.0 - [draft specification](https://osgi.github.io/osgi/cmpn/service.log.stream.html)
-    * Separated out of the Log Service Specification (which was moved into Core R8)
 
 * Other updates
   * Removal of Initial Provisioning Specification - [tracking issue](https://github.com/osgi/osgi/issues/155)
