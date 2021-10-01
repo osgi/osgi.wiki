@@ -1,4 +1,4 @@
-# Device Service Specification for EnOcean 1.0
+# Device Service Specification for EnOcean™ Technology 1.0
 
 This specification defines how OSGi bundles can be developed to discover and control EnOcean devices on the one hand, and act as EnOcean devices and interoperate with EnOcean clients on the other hand. 
 
