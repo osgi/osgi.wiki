@@ -14,7 +14,7 @@ This is the Release Plan for Compendium Release 8 (R8).
     * Condition support
     * `AnyService` support
     * `Optional` support for field and constructor injection
-  * Promises Specification 1.2 - [draft specification](https://osgi.github.io/osgi/cmpn/util.promise.html)
+  * [Promises Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Promises-Specification-1.2)
     * Support for creating a Promise resolved by a CompletionStage and creating a CompletionStage resolved by a Promise
     * PromiseFactory options to require callbacks on executor threads
     * PromiseFactory method to create a new Promise resolved with a specified Promise
