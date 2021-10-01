@@ -28,4 +28,4 @@ This Specification's Plan Review was covered by the [Core Release 8 Release Plan
 
 ## Release Review
 
-The Specification Committee Ballot is to be called.
+The [Specification Committee Ballot](https://github.com/osgi/osgi/wiki/Release-Plan:-Core-R8#release-approval-ballot) to release has successfully concluded.
