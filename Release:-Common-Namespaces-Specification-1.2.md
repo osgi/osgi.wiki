@@ -19,7 +19,7 @@ This section defines a number of Namespaces that are not part of the OSGi Core s
 
 ## Compatible Implementations
 
-* N/A
+* Self-implementing
 
 # Ballots
 
