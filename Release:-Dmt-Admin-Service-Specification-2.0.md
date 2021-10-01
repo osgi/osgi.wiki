@@ -11,7 +11,7 @@ This specification defines an API for managing a device using general device man
 * [TCK](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/osgi.tck.cmpn/8.0.0/osgi.tck.cmpn-8.0.0.jar)
 
 * API
-  * [org.osgi:org.osgi.service.dmt:2.0.2](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.service.dmt/2.0.2/org.osgi.service.dmt-2.0.2.jar)
+  * [org.osgi:org.osgi.service.dmt:2.0.2](https://search.maven.org/remotecontent?filepath=org/osgi/org.osgi.service.dmt/2.0.2/org.osgi.service.dmt-2.0.2.jar)
 
 ## Compatible Implementations
 
