@@ -15,7 +15,7 @@ The Device Access specification supports the coordination of automatic detection
 
 ## Compatible Implementations
 
-* OSGi Device Manager 8.
+* OSGi Device Manager Impl 8.0.0
   * [org.osgi:org.osgi.impl.service.device.manager:8.0.0](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.impl.service.device.manager/8.0.0/org.osgi.impl.service.device.manager-8.0.0.jar)
 
 # Ballots
