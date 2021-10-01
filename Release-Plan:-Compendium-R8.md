@@ -34,6 +34,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Event Admin Service Specification 1.4](https://github.com/osgi/osgi/wiki/Release:-Event-Admin-Service-Specification-1.4)
   * [Dmt Admin Service Specification 2.0](https://github.com/osgi/osgi/wiki/Release:-Dmt-Admin-Service-Specification-2.0)
   * [Remote Service Admin Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Remote-Service-Admin-Service-Specification-1.1)
+  * [JTA Transaction Services Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-JTA-Transaction-Services-Specification-1.0)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
