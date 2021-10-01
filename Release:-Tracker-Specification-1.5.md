@@ -11,7 +11,7 @@ This specification defines two utility classes, ServiceTracker and BundleTracker
 * [TCK](https://github.com/osgi/materials/raw/a42580325815a8112a18b358585e96d4dd3b8a15/Core%20Release%208%20(EFSP)/repo/org/osgi/osgi.tck.core/8.0.0/osgi.tck.core-8.0.0.jar)
 
 * API
-  * [org.osgi:org.osgi.util.tracker:1.5.4](https://search.maven.org/remotecontent?filepath=org/osgi/org.osgi.util.tracker/1.5.3/org.osgi.util.tracker-1.5.4.jar)
+  * [org.osgi:org.osgi.util.tracker:1.5.4](https://search.maven.org/remotecontent?filepath=org/osgi/org.osgi.util.tracker/1.5.4/org.osgi.util.tracker-1.5.4.jar)
 
 ## Compatible Implementations
 
@@ -26,4 +26,4 @@ This Specification's Plan Review was covered by the [Core Release 8 Release Plan
 
 ## Release Review
 
-The Specification Committee Ballot is to be called.
+The [Specification Committee Ballot](https://github.com/osgi/osgi/wiki/Release-Plan:-Core-R8#release-approval-ballot) to release has successfully concluded.
