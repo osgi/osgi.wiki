@@ -18,7 +18,6 @@ The Network Interface Information Service is a service that provides a standard 
 * OSGi Network Adapter Impl 8.0.0
   * [org.osgi:org.osgi.impl.service.networkadapter:8.0.0](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.impl.service.networkadapter/8.0.0/org.osgi.impl.service.networkadapter-8.0.0.jar)
 
-
 # Ballots
 
 ## Plan Review
