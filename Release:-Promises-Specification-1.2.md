@@ -12,6 +12,7 @@ This specification defines a Promises API which is independent of all other OSGi
 
 * API
   * [org.osgi:org.osgi.util.promise:1.2.0](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.util.promise/1.2.0/org.osgi.util.promise-1.2.0.jar)
+  * [org.osgi:org.osgi.util.function:1.2.0](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/repo/org/osgi/org.osgi.util.function/1.2.0/org.osgi.util.function-1.2.0.jar)
 
 ## Compatible Implementations
 
