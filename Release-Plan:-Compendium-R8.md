@@ -29,6 +29,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Preferences Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Preferences-Service-Specification-1.1)
   * [User Admin Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-User-Admin-Service-Specification-1.1)
   * [Wire Admin Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Wire-Admin-Service-Specification-1.0)
+  * [Device Service Specification for UPnP 1.2](https://github.com/osgi/osgi/wiki/Release:-Device-Service-Specification-for-UPnP-1.2)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
