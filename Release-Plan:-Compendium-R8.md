@@ -45,7 +45,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * CDI Integration Specification 1.0
   * Residential Device Management Tree Specification 1.0
   * TR-157 Amendment 3 Software Module Guidelines 1.0
-  * TR069 Connector Service Specification 1.0
+  * [TR069 Connector Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-TR069-Connector-Service-Specification-1.0)
   * Device Service Specification for EnOcean™ Technology 1.0
   * Device Abstraction Layer Specification 1.0
   * Device Abstraction Layer Functions Specification 1.0
