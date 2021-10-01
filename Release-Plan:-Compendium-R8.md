@@ -26,6 +26,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Device Access Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Device-Access-Specification-1.1)
   * [Configuration Admin Service Specification 1.6](https://github.com/osgi/osgi/wiki/Release:-Configuration-Admin-Service-Specification-1.6)
   * [Metatype Service Specification 1.4](https://github.com/osgi/osgi/wiki/Release:-Metatype-Service-Specification-1.4)
+  * [Preferences Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Preferences-Service-Specification-1.1)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
