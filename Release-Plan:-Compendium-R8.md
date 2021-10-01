@@ -41,6 +41,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Web Applications Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Web-Applications-Specification-1.0)
   * [Coordinator Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Coordinator-Service-Specification-1.0)
   * [Repository Service Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Repository-Service-Specification-1.1)
+  * [Service Loader Mediator Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Service-Loader-Mediator-Specification-1.0)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
