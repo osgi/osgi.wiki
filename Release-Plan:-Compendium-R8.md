@@ -6,8 +6,8 @@ This is the Release Plan for Compendium Release 8 (R8).
 
 * New specifications:
   * [Service Layer API for oneM2M™ 1.0](https://github.com/osgi/osgi/wiki/Release:-Service-Layer-API-for-oneM2M-1.0)
-  * [Features Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Feature-Service-Specification-1.0)
   * [Typed Event Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Typed-Event-Service-Specification-1.0)
+  * [Features Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Feature-Service-Specification-1.0)
 
 * Existing specifications with updates
   * [Declarative Services Specification 1.5](https://github.com/osgi/osgi/wiki/Release:-Declarative-Services-Specification-1.5)
