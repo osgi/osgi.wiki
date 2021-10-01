@@ -1,4 +1,4 @@
-# Device Service Specification for UPnP 1.2
+# Device Service Specification for UPnP™ Technology 1.2
 
 This specification specifies how OSGi bundles can be developed that interoperate with UPnP™ (Universal Plug and Play) devices and UPnP control points.
 
