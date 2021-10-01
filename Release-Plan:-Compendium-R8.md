@@ -10,9 +10,9 @@ This is the Release Plan for Compendium Release 8 (R8).
   * Typed Event Service Specification 1.0 - [tracking issue](https://github.com/osgi/osgi/issues/183) [draft specification](https://osgi.github.io/osgi/cmpn/service.typedevent.html)
 
 * Existing specifications with updates
-  * Declarative Services Specification 1.5 - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html)
-    * Condition support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-satisfying.condition)
-    * `AnyService` support - [draft specification](https://osgi.github.io/osgi/cmpn/service.component.html#service.component-anyservice)
+  * [Declarative Services Specification 1.5](https://github.com/osgi/osgi/wiki/Release:-Declarative-Services-Specification-1.5)
+    * Condition support
+    * `AnyService` support
     * `Optional` support for field and constructor injection
   * Promises Specification 1.2 - [draft specification](https://osgi.github.io/osgi/cmpn/util.promise.html)
     * Support for creating a Promise resolved by a CompletionStage and creating a CompletionStage resolved by a Promise
