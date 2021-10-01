@@ -50,6 +50,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Cluster Information Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Cluster-Information-Specification-1.0)
   * [Configurator Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Configurator-Specification-1.0)
   * [JAX-RS Whiteboard Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-JAX-RS-Whiteboard-Specification-1.0)
+  * [XML Parser Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-XML-Parser-Service-Specification-1.0)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * [CDI Integration Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-CDI-Integration-Specification-1.0)
