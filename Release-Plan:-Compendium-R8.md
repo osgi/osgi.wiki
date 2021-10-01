@@ -55,7 +55,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Device Service Specification for EnOcean™ Technology 1.0](https://github.com/osgi/osgi/wiki/Release:-Device-Service-Specification-for-EnOcean-Technology-1.0)
   * [Device Abstraction Layer Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Device-Abstraction-Layer-Specification-1.0)
   * [Device Abstraction Layer Functions Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Device-Abstraction-Layer-Funtions-Specification-1.0)
-  * Network Interface Information Service Specification 1.0
+  * [Network Interface Information Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Network-Interface-Information-Service-Specification-1.0)
   * Resource Monitoring Specification 1.0
   * USB Information Device Category Specification 1.0
   * Serial Device Service Specification 1.0
