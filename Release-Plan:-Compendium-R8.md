@@ -59,7 +59,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [Resource Monitoring Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Resource-Monitoring-Specification-1.0)
   * [USB Information Device Category Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-USB-Information-Device-Category-Specification-1.0)
   * [Serial Device Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Serial-Device-Service-Specification-1.0)
-  * Device Service Specification for ZigBee™ Technology 1.0
+  * [Device Service Specification for ZigBee™ Technology 1.0](https://github.com/osgi/osgi/wiki/Release:-Device-Service-Specification-for-ZigBee-Technology-1.0)
 
 * Other updates
   * Removal of Initial Provisioning Specification - [tracking issue](https://github.com/osgi/osgi/issues/155)
