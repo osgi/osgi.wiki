@@ -46,6 +46,7 @@ This is the Release Plan for Compendium Release 8 (R8).
   * [REST Management Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-REST-Management-Service-Specification-1.0)
   * [Asynchronous Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Asynchronous-Service-Specification-1.0)
   * [Http Whiteboard Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Http-Whiteboard-Specification-1.1)
+  * [Transaction Control Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Transaction-Control-Service-Specification-1.0)
 
 * Existing specifications added unchanged from Enterprise R7 and Residential R6
   * CDI Integration Specification 1.0
