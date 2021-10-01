@@ -18,7 +18,7 @@ This is the Release Plan for Compendium Release 8 (R8).
     * Support for creating a Promise resolved by a CompletionStage and creating a CompletionStage resolved by a Promise
     * PromiseFactory options to require callbacks on executor threads
     * PromiseFactory method to create a new Promise resolved with a specified Promise
-  * Log Stream Provider Service Specification 1.0 - [draft specification](https://osgi.github.io/osgi/cmpn/service.log.stream.html)
+  * [Log Stream Provider Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Log-Stream-Provider-Service-Specification-1.0)
     * Separated out of the Log Service Specification (which was moved into Core R8)
 
 * Existing specifications unchanged from Compendium R7
