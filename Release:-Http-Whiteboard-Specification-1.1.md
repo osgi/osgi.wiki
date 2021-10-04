@@ -2,7 +2,7 @@
 
 The OSGi Http Whiteboard Specification provides a light and convenient way of using servlets, servlet filters, servlet listeners and web resources in an OSGi environment through the use of the Whiteboard Pattern.
 
-* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.1-http-whiteboard-service)
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.1-http-whiteboard)
 
 * [Specification Document (Compendium Release 8 PDF)](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/osgi.cmpn-8.0.0.pdf)
 
