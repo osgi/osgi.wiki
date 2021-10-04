@@ -110,4 +110,4 @@ The Specification Committee Ballot commenced on 2021-10-04 and will conclude on 
 | Jürgen Albert | Data in Motion | +1 |
 | BJ Hargrave | IBM | +1 |
 | Ray Augé | Participant Members | +1 |
-
+| Kai Hackbarth | Bosch | +1 |
