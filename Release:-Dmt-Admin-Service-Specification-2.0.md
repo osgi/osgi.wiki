@@ -2,7 +2,7 @@
 
 This specification defines an API for managing a device using general device management concepts but providing an effective plugin model to link the generic tree to the specific device functions. 
 
-* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/1.2-http-service)
+* [Release Record](https://projects.eclipse.org/projects/technology.osgi/releases/2.0-dmt-admin-service)
 
 * [Specification Document (Compendium Release 8 PDF)](https://github.com/osgi/materials/raw/db0b87d4164841a8bd82ebbdf880621a20f3bf48/Compendium%20Release%208/osgi.cmpn-8.0.0.pdf)
 
