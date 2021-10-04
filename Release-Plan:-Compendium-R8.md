@@ -102,7 +102,7 @@ The project team plans to complete the [specification version](https://www.eclip
 
 ## Release Approval Ballot
 
-The Specification Committee Ballot commenced on 2021-10-04.
+The Specification Committee Ballot commenced on 2021-10-04 and will conclude on 2021-10-11.
 
 | Representative | Representative for: | Vote |
 | -- | -- | -- |
