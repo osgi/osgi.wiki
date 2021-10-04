@@ -106,4 +106,7 @@ The Specification Committee Ballot commenced on 2021-10-04 and will conclude on 
 
 | Representative | Representative for: | Vote |
 | -- | -- | -- |
+| David Bosschaert | Participant Members | +1 |
+| Jürgen Albert | Data in Motion | +1 |
+| BJ Hargrave | IBM | +1 |
 
