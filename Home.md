@@ -74,7 +74,7 @@ Welcome to the OSGi wiki!
   * [TR-157 Amendment 3 Software Module Guidelines 1.0](https://github.com/osgi/osgi/wiki/Release:-TR-157-Amendment-3-Software-Module-Guidelines-1.0)
   * [Typed Event Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Typed-Event-Service-Specification-1.0)
   * [Log Stream Provider Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Log-Stream-Provider-Service-Specification-1.0)
-  * [Features Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Feature-Service-Specification-1.0)
+  * [Feature Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Feature-Service-Specification-1.0)
   * [XML Parser Service Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-XML-Parser-Service-Specification-1.0)
   * [Promises Specification 1.2](https://github.com/osgi/osgi/wiki/Release:-Promises-Specification-1.2)
   * [Push Stream Specification 1.0](https://github.com/osgi/osgi/wiki/Release:-Push-Stream-Specification-1.0)
