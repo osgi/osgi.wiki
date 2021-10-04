@@ -99,3 +99,11 @@ The Specification Committee Ballot concluded successfully on 2021-05-31 with the
 ## Release Review
 
 The project team plans to complete the [specification version](https://www.eclipse.org/projects/efsp/#efsp-version-lifecycle) by Sep 13, 2021 and commence the [Release review](https://www.eclipse.org/projects/efsp/#efsp-reviews-release).
+
+## Release Approval Ballot
+
+The Specification Committee Ballot commenced on 2021-10-04.
+
+| Representative | Representative for: | Vote |
+| -- | -- | -- |
+
