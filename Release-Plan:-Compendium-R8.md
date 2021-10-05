@@ -112,4 +112,5 @@ The Specification Committee Ballot commenced on 2021-10-04 and will conclude on 
 | Ray Augé | Participant Members | +1 |
 | Kai Hackbarth | Bosch | +1 |
 | Tim Ward | Committer Members | +1 |
-|  | Total | 6 |
+| Christer Larsson | Makewave | +1 |
+|  | Total | 7 |
