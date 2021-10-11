@@ -113,4 +113,5 @@ The Specification Committee Ballot commenced on 2021-10-04 and will conclude on 
 | Kai Hackbarth | Bosch | +1 |
 | Tim Ward | Committer Members | +1 |
 | Christer Larsson | Makewave | +1 |
-|  | Total | 7 |
+| James Hunt | aicas | +1 |
+|  | Total | 8 |
