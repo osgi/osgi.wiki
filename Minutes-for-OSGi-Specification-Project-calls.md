@@ -1,5 +1,31 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-10-13 Call
+
+Attendees:
+BJ Hargrave,
+Jürgen Albert,
+Mark Hoffmann,
+David Bosschaert,
+Tom Watson,
+Stefan Bischof,
+Todor Boev,
+Kai Hackbarth,
+Tim Ward
+
+BJ: The compendium R8 release vote has succeeded. Apart from publishing the artifacts and updating the doc pages on the website the release is done.
+
+BJ/Jürgen will send announcements.
+
+We need to start looking at work items for R9.
+
+BJ goes through the issues and PRs.
+
+Meeting finished. Next meeting: Wednesday October 27th, at 1500 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
+
 # 2021-09-29 Call
 
 Attendees:
