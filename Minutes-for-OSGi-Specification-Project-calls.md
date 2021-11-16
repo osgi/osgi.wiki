@@ -1,5 +1,33 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-11-10 Call
+
+Attendees:
+BJ Hargrave,
+Jürgen Albert,
+Mark Hoffmann,
+Stefan Bischof,
+David Bosschaert,
+Francois Papon,
+Tom Watson,
+Kai Hackbarth
+
+Because of the end of DST we're moving the call by on hour so that its effectively at the same time as during DST for everyone going forward. This will help everyone to attend.
+
+Scott Lewis has helped to integrate ECF into the OSGi build as an RSA implementation. All TCK tests are now regularly green.
+
+BJ we need to start working on R9 deliverables.
+
+Mark states that he intends to pick up the messaging spec that he worked on before for R9.
+
+Jürgen is planning to finish the Condition Factory work.
+
+David says that he plans to propose requirements for a Features Launcher.
+
+Next meeting: Wednesday November 24th, at 1600 UTC (adjust for your own timezone / daylight saving time)
+
+* Meeting location: https://eclipse.zoom.us/j/93367977807
+
 # 2021-10-13 Call
 
 Attendees:
