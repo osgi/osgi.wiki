@@ -1,5 +1,26 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2021-12-08 Call
+
+Attendees:
+BJ Hargrave,
+Jürgen Albert,
+Mark Hoffmann,
+Stefan Bischof,
+Tom Watson,
+Tim Ward,
+Raymond Auge,
+Todor Boev
+
+Tom discusses issue with protocol handler in the JDK, perhaps send email to OpenJDK lists to seek input about the issue.
+
+BJ and company: Discuss github PRs & Issues
+
+* TCK jars mechanics are setup to be deposited into Maven Central (pending a future release)
+* discuss Eclipse Jakarta w.r.t. HTTP* specs
+
+Next meeting: Wednesday January 5th, at 1600 UTC
+
 # 2021-11-10 Call
 
 Attendees:
