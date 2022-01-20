@@ -17,7 +17,7 @@ Core R9 topics:
 Compendium R9:
 * David has prepared a requirements document for a new Feature Launcher, and goes through the document. BJ, Stefan and others have questions and suggestions. David will incorporate them for the next call.
 
-Converter SR: there were no objections via email, so David will announce the SR to be done via osgi-dev and create an issue where progress can be tracked (created issue #402).
+Converter SR: there were no objections via email, so David will announce the SR to be done via osgi-dev and create an issue where progress can be tracked (created issue https://github.com/osgi/osgi/issues/402).
 
 Next meeting: Wednesday February 2nd, at 1600 UTC
 
