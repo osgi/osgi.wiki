@@ -1,5 +1,45 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-01-19 Call
+
+Attendees:
+BJ Hargrave,
+Stefan Bischof,
+Tom Watson,
+Raymond Auge,
+David Bosschaert,
+Todor Boev
+
+Core R9 topics:
+* Discussion about URL Handler and future Java versions. We need to find a solution and Tom has a proposal. David will ping Karl to join the discussion next time.
+* Discussion about potentially moving serviceloader into core.
+
+Compendium R9:
+* David has prepared a requirements document for a new Feature Launcher, and goes through the document. BJ, Stefan and others have questions and suggestions. David will incorporate them for the next call.
+
+Converter SR: there were no objections via email, so David will announce the SR to be done via osgi-dev and create an issue where progress can be tracked (created issue #402).
+
+Next meeting: Wednesday February 2nd, at 1600 UTC
+
+# 2022-01-05 Call
+
+Attendees:
+BJ Hargrave,
+Raymond Auge,
+Tom Watson
+David Bosschaert,
+Jürgen Albert
+
+Discussion about micro version update policy, following the update to the converter.
+
+In OSGi, the version of the artifact is the same as the version of the main Java package inside the artifact.
+
+Discussion about the Service Release of the OSGi Converter. David will send a mail to osgi-dev about it.
+
+There is a new requirements document for the feature launcher, but since not all who are interested in this topic are on the call, we'll keep that discussion for next time.
+
+Next meeting: Wednesday January 19th, at 1600 UTC
+
 # 2021-12-08 Call
 
 Attendees:
