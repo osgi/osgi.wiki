@@ -1,5 +1,41 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-02-16 Call
+
+The call for Feb 2nd was cancelled.
+
+Attendees:
+BJ Hargrave,
+Stefan Bischof,
+Mark Hoffman,
+Jürgen Albert,
+Karl Pauls,
+Tom Watson,
+Raymond Auge,
+David Bosschaert,
+Todor Boev,
+Tim Ward,
+Carsten Ziegeler (after 1 hour)
+
+Jürgen has done an OSGi-related interview with Adam Bien, its available here: https://airhacks.fm/#episode_175
+
+We are going through the issues at https://github.com/osgi/osgi/issues
+
+Discussion about URL handlers and Java 17+ (https://github.com/osgi/osgi/issues/226), BJ updates the bug with discussion conclusion.
+
+BJ has done the Service Release previously discussed. It contains converter 1.0.9, annotations 8.1.0 and annotations.bundle 2.0.0. David will send out a note on osgi-dev.
+
+Carsten leads the discussion about the Jakarta update for http-whiteboard (https://github.com/osgi/osgi/issues/381).
+The intention is to make it possible for implementations to support the old http-whiteboard in the same framework together with the new implementations so that users can gradually migrate.
+
+Discussion about `Preprocessor`. Maybe it should be a clone of the Filter interface rather than an empty subinterface?
+
+Carsten has worked on an updated implementation.
+
+BJ/Stefan: we might move the minimum Java version for OSGi to Java 11, at least for some specifications like the Jakarta related ones.
+
+Next call: Wednesday March 3rd, for details see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
 # 2022-01-19 Call
 
 Attendees:
