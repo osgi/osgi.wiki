@@ -1,5 +1,20 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-03-02 Call
+
+Attendees:
+
+BJ Hargrave,
+Mark Hoffman,
+Tom Watson,
+Raymond Auge,
+David Bosschaert,
+Todor Boev
+
+Discussion about the Feature Launcher Requirements: https://github.com/osgi/osgi/blob/requirements/386/.design/requirements-386.md
+
+Next call: Wednesday March 30th, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
 # 2022-02-16 Call
 
 The call for Feb 2nd was cancelled.
