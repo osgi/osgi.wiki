@@ -1,5 +1,33 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-03-30 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tim Ward
+- Mark Hoffman
+- Tom Watson
+- Raymond Augé
+- Todor Boev
+- Stefan Bischof
+
+## Issue 381 - Http Whiteboard update
+
+We discussed the proposal in the branch in the spec call today. It looks good. We had a couple of comments.
+
+1. ServletContextHelper should be moved into a context sub-package of whiteboard (similar to how it is in a context sub-package in the current Http Whiteboard spec).
+2. The branch should also include the removal of the old org.osgi.service.http.whiteboard projects and other changes related to the replacement by the new org.osgi.service.servlet.whiteboard package.
+
+## Issue 385 - Jakarta RESTful Service Whiteboard
+
+We discussed the proposal in the branch in the spec call today. It looks good. We asked for the PR to be moved to a branch which Tim will do.
+
+## Issue 416 - TCK use and documentation
+
+BJ suggested modifying how the TCK is packaged and executed to use a more modern maven structure and using bnd-testing-maven-plugin to execute the TCK. This would be more useful for others to see how to run the TCK in their builds once we eventually release the TCK artifacts to Maven Central.
+
+
 # 2022-03-02 Call
 
 Attendees:
