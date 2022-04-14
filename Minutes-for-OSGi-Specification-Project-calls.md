@@ -1,5 +1,34 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-04-13 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tim Ward
+- Mark Hoffman
+- Tom Watson
+- Raymond Augé
+- David Bosschaert
+- Stefan Bischof
+- Jürgen Albert
+
+David on behalf of Carsten has flagged Portable Contracts (http://docs.osgi.org/reference/portable-java-contracts.html). We need these in the updated Jakarta-referencing specs. We should rename the contracts, not just reversion then. The new name should probably be JakartaABC (e.g. JakartaServlet). We should also ask the Jakarta project to include these contracts in their API jars.  
+BJ will start updating the contract names.
+
+David suggests that we organise a spec project F2F meeting at EclipseCon 2022. Best time would be during the community day, Monday October 24.
+David will try to organise a room for this.
+
+Discussion about Feature Launcher spec. Stefan has briefly mentioned some new requirements on the Feature Launcher issue. Stefan will prepare Feature Launcher requirement doc PRs with the details.
+
+Mark and Jürgen would like to bring some OSGi spec implementations to the Eclipse Project.  
+BJ: we can add repositories for these in the OSGi organisation. As package name we should probably use something that starts with `org.osgi.impl...`
+
+Stefan indicates that he plans to update the OSGi JDBC spec.  
+Discussion about how to handle the `SHOULD`s from the spec in the TCK. It seems that in this case we don't need to differentiate tests for it, but if this would be necessary, Stefan has suggerted a JUnit 5 annotation `@EnabledIfSystemProperty`.
+
+Next call: Wednesday April 27th, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
 # 2022-03-30 Call
 
 Attendees:
