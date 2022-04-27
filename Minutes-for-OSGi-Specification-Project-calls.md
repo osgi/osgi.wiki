@@ -1,5 +1,29 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-04-27 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tim Ward
+- Tom Watson
+- Todoe Boev
+- David Bosschaert
+- Stefan Bischof
+- Jürgen Albert
+- Mark Hoffman
+
+David: JB Onofre from Eclipsecon has been so kind to arrange us a room at Eclipsecon Ludwigsburg on Monday October 24th, so we can have hold a OSGi Specification Project F2F there.
+
+Discussion about PRs and issues.
+
+Long discussion about issue #420.
+
+Jürgen has picked up the Condition Factory spec that he worked on in the past and walks the group through his current thinking. The scope seems to have expanded a bit to some additional use-cases.  
+Long discussion about the details/semantics of this spec and how it interacts with use of services and service objects. 
+
+Next call: Wednesday May 11th, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
 # 2022-04-13 Call
 
 Attendees:
@@ -16,7 +40,7 @@ Attendees:
 David on behalf of Carsten has flagged Portable Contracts (http://docs.osgi.org/reference/portable-java-contracts.html). We need these in the updated Jakarta-referencing specs. We should rename the contracts, not just reversion then. The new name should probably be JakartaABC (e.g. JakartaServlet). We should also ask the Jakarta project to include these contracts in their API jars.  
 BJ will start updating the contract names.
 
-David suggests that we organise a spec project F2F meeting at EclipseCon 2022. Best time would be during the community day, Monday October 24.
+David suggests that we organise a spec project F2F meeting at EclipseCon 2022. Best time would be during the community day, Monday October 24.  
 David will try to organise a room for this.
 
 Discussion about Feature Launcher spec. Stefan has briefly mentioned some new requirements on the Feature Launcher issue. Stefan will prepare Feature Launcher requirement doc PRs with the details.
