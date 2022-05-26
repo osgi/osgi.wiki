@@ -36,7 +36,9 @@ Discussion about R9
 
 * Compendium R9
 
-> Do we aim for Jakarta 9 or 10?
+> Do we aim for Jakarta 9 or 10?  
+> In general aim to support Jakarta 9, since Jakarta 10 specs will (generally) be backward compatible with 9. However individual OSGi-Jakarta related specs can opt to support newer (J10) features.
+
 
 > Discussion about Java 8 vs Java 11 for API signatures.  
 > Consensus to stay on Java 8 for the API unless a certain spec has a specific need to move up to Java 11 for the API (like Http Whiteboard). Then we can require Java 11 for the API of that spec only.
