@@ -1,5 +1,50 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-05-25 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tim Ward
+- David Bosschaert
+- Stefan Bischof
+
+Discussion about PRs and issues.
+
+BJ has started on the Java Contracts.
+
+David says that Carsten has the new Http Whiteboard API and Tests done. There are some issues with building the spec using Java 11.  
+BJ: that is likely due to the custom doclet. We need to fix this. BJ will create an issue for this.
+
+# 2022-05-11 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tom Watson
+- Jürgen Albert
+- Stefan Bischof
+- David Bosschaert
+- Mark Hoffman
+- Raymond Augé
+
+Discussion about R9
+
+* Core R9
+
+> Strawman date: Nov 1st, 2022
+
+* Compendium R9
+
+> Do we aim for Jakarta 9 or 10?
+
+> Discussion about Java 8 vs Java 11 for API signatures.  
+> Consensus to stay on Java 8 for the API unless a certain spec has a specific need to move up to Java 11 for the API (like Http Whiteboard). Then we can require Java 11 for the API of that spec only.
+
+> Strawman date: March 1st, 2023
+
+BJ: we need to increase activity to get things done!
+
 # 2022-04-27 Call
 
 Attendees:
@@ -7,7 +52,7 @@ Attendees:
 - BJ Hargrave
 - Tim Ward
 - Tom Watson
-- Todoe Boev
+- Todor Boev
 - David Bosschaert
 - Stefan Bischof
 - Jürgen Albert
