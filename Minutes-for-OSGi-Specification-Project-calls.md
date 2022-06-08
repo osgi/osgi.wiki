@@ -1,5 +1,27 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-06-08 Call
+
+Attendees:
+
+- BJ Hargrave
+- Tim Ward
+- David Bosschaert
+- Christoph Läubrich
+- Tom Watson
+- Mark Hoffmann
+
+BJ moved the entire build over to Java 17. This should help with the specwork for technologies that need newer versions than Java 8.  
+There is one exception: the custom JavaDoc doclet, that doesn't work with Java 17 yet and needs to be refactored (https://github.com/osgi/osgi/issues/444). For the moment it's just executed with Java 8.  
+BJ is interested if this solves the problems that Carsten Ziegeler had before.
+
+Discussion about various issue tickets (see https://github.com/osgi/osgi/issues for details).
+
+David mentions that he has started on an implementation of a Feature Launcher on a branch in Apache Felix. He intends to start on the design document soon.
+
+Next call: Wednesday June 22th, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+ 
+
 # 2022-05-25 Call
 
 Attendees:
