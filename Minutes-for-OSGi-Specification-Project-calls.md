@@ -1,5 +1,34 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-06-22 Call
+
+Attendees:
+
+- BJ Hargrave
+- Stefan Bischof
+- Guido Grune
+- Christoph Läubrich
+- Jürgen Albert
+- Mark Hoffmann
+- David Bosschaert
+
+Carsten has reported that he still has some issue with the build.  
+BJ will check if he can see something.
+
+Discussion about bugs:
+ #448  
+ #449  
+ #450   
+ #451  
+
+Stefan is requesting an update release of the JDBC spec sometime soon.  
+Maybe we can release a Compendium 8.1 sometime?
+This way we could do a release of Compendium before a new release of Core is done, and still keep the major release numbers aligned.
+
+Another benefit of this would be that the release will be in Maven Central.
+
+Next call: Wednesday July 6th, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
 # 2022-06-08 Call
 
 Attendees:
