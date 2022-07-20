@@ -1,5 +1,41 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-07-20 Call
+
+Attendees:
+
+- BJ Hargrave
+- Stefan Bischof
+- Christoph Läubrich
+- Jürgen Albert (briefly)
+- Mark Hoffmann
+- David Bosschaert
+- Raymond Augé
+- Tom Watson
+
+BJ start with describing the OSGi activities planned around the EclipseCon timeframe.  
+We could have a dedicated OSGi-talk day, on Monday October 24.  
+Then we could have spec-related days on Tuesday 25 and Wednesday 26 October.  
+Jürgen mentions that he has spoken with the EclipseCon committee and that we are offered with a room nearby that we could use. There would be a cost involved.  
+David says that at least for some the cost of the conference may be an issue. Normally if you're a speaker there is no cost.  
+Jürgen, this is an issue that will need to be discussed within the Steering Committee.
+
+Discussion of bugs/issues.
+
+BJ discusses the proposed update to the Promise API.
+
+Discussion about the runtime exceptions in the framework API that are generally not helpful. For example `ServiceRegistration.unregister()` can throw an `IllegalStateException`.  
+Christophe proposes new methods that don't throw these.  
+BJ suggests to remove these RuntimeExceptions from the signature.  
+David is concerned that we are making a semantic change, albeit small, which might cause things to break. 
+Consensus is to survey the APIs and make a proposal.  
+
+Mark says that he has been working on a JAXRS Whiteboard implementation that he would like to be hosted at OSGi/Eclipse.
+We need to come up with a package name for it and find a location (either existing repo or a new repo).
+
+Next call: Wednesday August 31st, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
+
 # 2022-06-22 Call
 
 Attendees:
