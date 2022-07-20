@@ -13,7 +13,7 @@ Attendees:
 - Raymond Augé
 - Tom Watson
 
-BJ start with describing the OSGi activities planned around the EclipseCon timeframe.  
+BJ starts with describing the OSGi activities planned around the EclipseCon timeframe.  
 We could have a dedicated OSGi-talk day, on Monday October 24.  
 Then we could have spec-related days on Tuesday 25 and Wednesday 26 October.  
 Jürgen mentions that he has spoken with the EclipseCon committee and that we are offered with a room nearby that we could use. There would be a cost involved.  
