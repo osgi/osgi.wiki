@@ -1,5 +1,40 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-08-31 Call
+
+Attendees:
+
+- BJ Hargrave
+- Stefan Bischof
+- Christoph Läubrich
+- Mark Hoffmann
+- Tom Watson
+- Tim Ward
+- Todor Boev
+
+Discussion of PRs.
+
+After discussion, BJ merges PR 462. BJ will look into which BundleContext methods are framework specific vs. bundle specific to consider allowing the framework specific methods to continue working on a closed BundleContext. BJ will open a new issue to track TCK changes for 462.
+
+Discussion of bugs/issues.
+
+470: Update Core spec to make clear getEntry does not participate in multi-release shenanigans. Update DS spec to discuss multi-release: tools are not required to process version folders, component impl class should not be versioned and should instead depend upon a versioned helper class if necessary.
+
+469: After discussion, this project is not currently interested in this.
+
+463: Defer further discussion until more research is done.
+
+449: Closed as fixed.
+
+385: Need to update Jersey deps
+
+455: When we update the JPA spec, we also need to update for jakarta namespace.
+
+436: Closed as withdrawn.
+
+Next call: Wednesday September 14, for details and local time see the calendar at https://projects.eclipse.org/projects/technology.osgi/contact
+
+
 # 2022-07-20 Call
 
 Attendees:
