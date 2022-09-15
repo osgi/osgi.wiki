@@ -1,5 +1,37 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-09-14 Call
+
+
+Attendees:
+
+- BJ Hargrave
+- Stefan Bischof
+- Christoph Läubrich
+- Mark Hoffmann
+- Tom Watson
+- Todor Boev
+- David Bosschaert
+
+Discussion of issues:
+
+* PR https://github.com/osgi/osgi/pull/343 / FELIX-6470
+This test seems to intermittently fail. David will follow up.
+
+* Issue #473 - JPA
+
+If we update JPA we should update it to use Jakarta.
+
+Most OSGi/JPA implementation support the propose change, including Gemini and Aries.
+
+* Issue #463 - OSGi Connect
+
+Second option seems the way to go. We can use a default method to avoid the major version bump.
+
+Don't forget the OSGi Summit at EclipseCon. https://blog.osgi.org/2022/09/osgi-summit-2022.html
+
+Next call: Wednesday September 28, 2022.
+
 # 2022-08-31 Call
 
 Attendees:
