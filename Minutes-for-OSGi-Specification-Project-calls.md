@@ -1,5 +1,32 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-10-25 F2F meeting 
+
+A face-to-face spec meeting was held at the FMZ during the OSGi Summit at EclipseCon 2022.
+
+Attendees:
+
+- BJ Hargrave
+- Jürgen Albert
+- Tim Ward
+- Thomas Calmant
+- Mark Hoffmann
+- Guido Grune
+- Christer Larsson
+- James Hunt
+- David Bosschaert
+- Amit Kumar Mondal
+- Thomas Driessen
+
+Phone:
+- Stefan Bischof
+- Kai Hackbarth
+
+Discussion about release schedule for Compendium 8.1.  
+8.1 will contain the following updates:
+* Promise 1.3
+* JDCB 1.1
+
 # 2022-09-14 Call
 
 
