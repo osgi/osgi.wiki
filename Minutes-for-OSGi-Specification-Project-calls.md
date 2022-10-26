@@ -1,6 +1,6 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
-# 2022-10-25 F2F meeting 
+# 2022-10-25/2022-10-26 F2F meeting 
 
 A face-to-face spec meeting was held at the FMZ during the OSGi Summit at EclipseCon 2022.
 
@@ -10,13 +10,13 @@ Attendees:
 - Jürgen Albert
 - Tim Ward
 - Thomas Calmant
-- Mark Hoffmann
+- Mark Hoffmann (only 25/10)
 - Guido Grune
 - Christer Larsson
 - James Hunt
 - David Bosschaert
 - Amit Kumar Mondal
-- Thomas Driessen
+- Thomas Driessen (only 25/10)
 
 Phone:
 - Stefan Bischof
@@ -26,9 +26,32 @@ Discussion about release schedule for Compendium 8.1.
 8.1 will contain the following updates:
 * Promise 1.3
 * JDCB 1.1
+* Whiteboard for Jakarte Servlet 2.0
+* Whiteboard for Jakarta-RS Whiteboard 2.0
+* Fix for https://github.com/osgi/osgi/issues/474
+
+Discussion about bug #474  
+The coordinator should not expose any intermediate state.
+
+bug 481, 442 and 43
+
+Discussion about the effects of using the BundleReference.getBundle() API on a closed BundleContext (which extends BundleReference). It should return the bundle still even though it has been closed.
+
+Compendium 8.1, which Jakarta release should we be aiming for?  
+We should aim for Jakarta 9  
+We need to ensure that for Portable contracts only a single package version and contract name matches a single contract name. For Jakarta 8 we have overlapping JavaXXX and JakartaXXX contracts - as it is confusing which contract to depend on, we should only have 1 choice. For this case we need to remove the JakartaXXX contracts as they are the same as the JavaXXX contracts.
+
+New Feature Launcher design proposal.  
+David walks through his initial design proposal and receives feedback.
+
+8.1 Compendium timelines
+* Nov 4 2022 RC1 of APIs to be published
+* Nov 18 All code and spec changes should be in place
+* Dec 9 Have the release
+* Dec 16 Have the spec committee vote on it.
+
 
 # 2022-09-14 Call
-
 
 Attendees:
 
