@@ -1,5 +1,19 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-11-22 Call
+
+Attendees:
+
+- Grzegorz Grzybek (PaxWeb)
+- Hannes Wellmann (PDI)
+- Christoph Läubrich
+- Mark Hoffmann
+- Stefan Bischof
+
+Short introduction of Grzegorz Grzybek and Hannes Wellmann.
+Stefan gave same information about how the spec-call normally works.
+Grzegorz Grzybek and Hannes Wellmann had been invited to next call. 
+
 # 2022-10-25/2022-10-26 F2F meeting 
 
 A face-to-face spec meeting was held at the FMZ during the OSGi Summit at EclipseCon 2022.
