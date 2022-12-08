@@ -23,7 +23,7 @@ BJ: one of the problems of this spec is that the compatible implementation is an
 Grzegorz thinks that Pax Web could potentially become a compatible implementation and will look into this for Compendium R9.  
 
 Discussion about why sometimes specs are removed.
-Christoph says that the Blueprint spec was removed but that there are still a lot of people using it.
+Christoph says that the Blueprint spec was removed but that there are still a lot of people using it.  
 BJ: the previous releases of Blueprint are still published and valid, there is was simply nobody at the time of removal who wanted to put the time in to maintain the spec, RI and CT. It can be brought back if someone is happy to keep it maintained.
 
 The following bugs were discussed: 486, 514, 520, 521
