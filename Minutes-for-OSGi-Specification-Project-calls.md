@@ -1,5 +1,35 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2022-12-07 Call
+
+Attendees:
+
+- Grzegorz Grzybek
+- Hannes Wellmann
+- Christoph Läubrich
+- Stefan Bischof
+- BJ Hargrave
+- Amit Kumar Mondal
+- Tim Ward
+- David Bosschaert
+
+Compendium 8.1:  
+RC1 artifact are on Maven Central.  
+Final build planned for Dec 9.  
+Monday 12 Dec vote kickoff. Vote for spec committee Dec 16.
+
+Grzegorz wants to look at updating the Web Application Spec (chapter 128).  
+BJ: one of the problems of this spec is that the compatible implementation is antiquated and should be updated. 
+Grzegorz thinks that Pax Web could potentially become a compatible implementation and will look into this for Compendium R9.  
+
+Discussion about why sometimes specs are removed.
+Christoph says that the Blueprint spec was removed but that there are still a lot of people using it.
+BJ: the previous releases of Blueprint are still published and valid, there is was simply nobody at the time of removal who wanted to put the time in to maintain the spec, RI and CT. It can be brought back if someone is happy to keep it maintained.
+
+The following bugs were discussed: 486, 514, 520, 521
+
+End of call. Next call: Wednesday December 21 2022, 1600UTC.
+
 # 2022-11-22 Call
 
 Attendees:
