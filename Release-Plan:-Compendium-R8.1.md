@@ -75,4 +75,5 @@ The Specification Committee Ballot commenced on 2022-12-12 and successfully conc
 
 | Representative | Representative for: | Vote |
 | -- | -- | -- |
-|  | Total | ? |
+| BJ Hargrave | IBM | +1 |
+|  | Total | 1 |
