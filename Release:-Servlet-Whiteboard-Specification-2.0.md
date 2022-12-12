@@ -15,7 +15,7 @@ The OSGi Servlet Whiteboard Specification provides a light and convenient way of
 
 ## Compatible Implementations
 
-* Apache Felix Http 5.0.0
+* Apache Felix Http 5.0.0-RC2
   * [org.apache.felix:org.apache.felix.http.jetty:5.0.0-RC2](https://search.maven.org/remotecontent?filepath=org/apache/felix/org.apache.felix.http.jetty/5.0.0-RC2/org.apache.felix.http.jetty-5.0.0-RC2.jar)
 
 # Ballots
