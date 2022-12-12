@@ -13,7 +13,7 @@ Welcome to the OSGi wiki!
 
 ### Compendium Release 8.1
 
-* [Data Service Specification for JDBC 1.`](https://github.com/osgi/osgi/wiki/Release:-Data-Service-Specification-for-JDBC-1.1)
+* [Data Service Specification for JDBC 1.1](https://github.com/osgi/osgi/wiki/Release:-Data-Service-Specification-for-JDBC-1.1)
 * [Whiteboard Specification for Jakarta Servlet 2.0](https://github.com/osgi/osgi/wiki/Release:-Servlet-Whiteboard-Specification-2.0)
 * [Whiteboard Specification for Jakarta RESTful Web Services 2.0](https://github.com/osgi/osgi/wiki/Release:-Jakarta-RS-Whiteboard-Specification-2.0)
 * [Promises Specification 1.3](https://github.com/osgi/osgi/wiki/Release:-Promises-Specification-1.3)
