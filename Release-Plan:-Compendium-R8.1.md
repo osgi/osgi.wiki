@@ -8,9 +8,9 @@ This is the Release Plan for Compendium Release 8.1 (R8.1).
 * Existing specifications with updates
   * [Data Service Specification for JDBC 1.1](https://github.com/osgi/osgi/wiki/Release:-Data-Service-Specification-for-JDBC-1.1)
   * [Whiteboard Specification for Jakarta Servlet 2.0](https://github.com/osgi/osgi/wiki/Release:-Servlet-Whiteboard-Specification-2.0)
-    * Replaces Http Whiteboard.
+    * Replaces Http Whiteboard for the Jakarta namespace change.
   * [Whiteboard Specification for Jakarta RESTful Web Services 2.0](https://github.com/osgi/osgi/wiki/Release:-Jakarta-RESTFul-Web-Services-Whiteboard-Specification-2.0)
-    * Replaces JAX-RS Whiteboard.
+    * Replaces JAX-RS Whiteboard for the Jakarta namespace change.
   * [Promises Specification 1.3](https://github.com/osgi/osgi/wiki/Release:-Promises-Specification-1.3)
   * [Push Stream Specification 1.1](https://github.com/osgi/osgi/wiki/Release:-Push-Stream-Specification-1.1)
 
