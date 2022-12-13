@@ -79,4 +79,5 @@ The Specification Committee Ballot commenced on 2022-12-12 and successfully conc
 | David Bosschaert | Participant Members | +1 |
 | Ray Augé | Participant Members | +1 |
 | Jürgen Albert | Data in Motion | +1 |
-|  | Total | 4 |
+| Tim Ward | Committer Members | +1 |
+|  | Total | 5 |
