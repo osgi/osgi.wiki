@@ -81,4 +81,5 @@ The Specification Committee Ballot commenced on 2022-12-12 and successfully conc
 | Jürgen Albert | Data in Motion | +1 |
 | Tim Ward | Committer Members | +1 |
 | Kai Hackbarth | Bosch | +1 |
-|  | Total | 6 |
+| James Hunt | aicas | +1 |
+|  | Total | 7 |
