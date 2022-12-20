@@ -82,4 +82,5 @@ The Specification Committee Ballot commenced on 2022-12-12 and successfully conc
 | Tim Ward | Committer Members | +1 |
 | Kai Hackbarth | Bosch | +1 |
 | James Hunt | aicas | +1 |
-|  | Total | 7 |
+| Christer Larsson | Makewave | +1 |
+|  | Total | 8 |
