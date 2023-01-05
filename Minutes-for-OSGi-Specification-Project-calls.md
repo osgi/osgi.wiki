@@ -1,5 +1,20 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-01-04 Call
+
+Attendees:
+
+- BJ Hargrave
+- David Bosschaert
+- Hannes Wellmann
+- Christoph Läubrich
+- Stefan Bischof
+- Tom Watson
+- Mark Hoffmann
+- Jürgen Albert
+
+The Compendium 8.1 release has concluded with a successful ballot. The release is completed and all the TCKs are now also in Maven Central.
+
 # 2022-12-07 Call
 
 Attendees:
