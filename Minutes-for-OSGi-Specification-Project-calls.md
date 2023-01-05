@@ -15,6 +15,21 @@ Attendees:
 
 The Compendium 8.1 release has concluded with a successful ballot. The release is completed and all the TCKs are now also in Maven Central.
 
+Christophe says that it would be great if it would be easy for a project to state that they are spec compliant (discussion #543).  
+Jürgen/BJ: there is no need to be a member of the working group for this. Jürgen will dig up the text.
+
+Projects can already go ahead to run tcks and state that they do so, everything is available for that.  
+
+There is some work needed to make it easy to 'drop in' an implementation to the TCK. #416
+
+Long discussion about ways running the tck tests and what constitutes compliance to the tck.
+
+To officially declare compliance with a spec, a very specific process needs to be followed. By deviating from this process an implementation may know that it mostly works, but that information cannot be used to declare compliance.
+
+Additional issues discussed: #538, 536, 535
+
+End of call. Next call: Wednesday January 18 2023, 1600UTC.
+
 # 2022-12-07 Call
 
 Attendees:
