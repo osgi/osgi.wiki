@@ -1,5 +1,28 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-01-18 Call
+
+Attendees:
+
+- BJ Hargrave
+- David Bosschaert
+- Christoph Läubrich
+- Tim Ward
+- Tom Watson
+- Grzegorz Grzybek
+
+Christoph is asking if it is possible to release the Core R8 TCKs into Maven Central.  
+BJ will look into this, it would be releasing the R8 TCK artifacts.
+
+Discussed the following:
+* PRs: #550
+* Issues: #558, #556, #555
+
+As part of this discussion extensions to the Feature Specification are made. Grzegorz mentions parallels in the Karaf project which we should look at for inspiration.  
+Tom also mentions that we need an identity type for feature documents. (Edit: this is already defined in the existing feature spec as being 'osgifeature': https://docs.osgi.org/specification/osgi.cmpn/8.1.0/service.feature.html#d0e154212 )
+
+End of call. Next call: Wednesday February 15 2023, 1600UTC.
+
 # 2023-01-04 Call
 
 Attendees:
