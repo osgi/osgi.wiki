@@ -1,5 +1,47 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-03-01 Call
+
+Attendees:
+
+- Stefan Bischof
+- Jürgen Albert
+- Thomas Watson
+- Grzegorz Grzybek
+- Mark Hoffmann
+- David Bosscheart
+- Christoph Läubrich
+- Hannes Wellmann
+
+
+Discussion
+- BJ announced last call that he will move on from OSGi and will vacate his post as Project Lead of the Spec and the technology Project.
+- Need to elect new Lead and Co-Lead for Spec Project and Tech Project.
+- Official proceedings not clear at the moment.
+- Tim offered to be the colead (Jürgen acts as Proxy) 
+- With BJ we lost more then just a lead. Also release architect and manger.
+- Tom: IBM relies heavily on bnd and hasn't pushed new specs in the past years. Thus no drive to take the lead here.
+- Stefan is willing to do more.
+- if(Tim = true) { Stefan = true }
+- Mark and Jürgen offer to be project Leads of the technology project.
+
+ToDo: Jürgen find out how the election could work.
+
+Tom takes lead for the technical part for this Meeting.
+
+#226 
+- Will be solved outside of OSGi.
+    - Tom and Paul want to work on a Util Project to have a delegate here
+    - Christoph asks if there is a more official way to get this fixed in the JDK.
+    - Tom will try to find out how the official process would look like
+#556
+- Karaf has something similar
+- Karaf Features can depend on each other
+- Suggestion to use requirements and capabilities to provide such a dependency 
+- Grzegorz will provide issues for issues that are missing.
+
+End Call
+
 # 2023-01-18 Call
 
 Attendees:
