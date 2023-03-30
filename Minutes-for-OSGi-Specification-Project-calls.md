@@ -1,5 +1,26 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-03-29 Call
+
+Attendees:
+
+- David Bosscheart
+- Jürgen Albert
+- Christoph Läubrich
+- Tim Ward
+- Stefan Bischof
+- Thomas Watson
+- Thomas Calmant
+- Hannes Wellmann
+- BJ Hargrave
+- Todor Boev
+
+During this call, the following issues were discussed:
+
+#575 Websockets Support - general consensus is that we can go ahead with the requirements gathering.
+
+#574 Multi-release bundles.
+
 # 2023-03-01 Call
 
 Attendees:
