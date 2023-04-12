@@ -1,5 +1,31 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-040-12 Call
+
+Attendees:
+
+- Tim Ward
+- Stefan Bischof
+- Mark Hoffmann
+- Thomas CALMANT
+- Todor Boev
+- Grzegorz Grzybek
+
+During this call the following issues were discussed:
+
+#574 Multi-Release Bundles - progress has stalled somewhat. It appears that bnd will not accept the Multiple Resource model and Tim has limited capacity to keep chasing this through. Awaiting further input from Peter.
+
+#575 Jakarta Websocket Whiteboard - initial requirements gathering has begun. Scope clarification is needed (e.g. is client support included). Grzegorz has agreed to provide some input based on the PAX Web implementation.
+
+#579 and #580 Webcontainer test logging - This is a logging issue and doesn't affect the test logic. Merged on the call
+
+#576 Webcontainer symbolic name usage - The tests should not use invalid names
+
+#577 WAB Classpath modification - The test logic is valid, but the comments are not. Grzegorz will create a PR to update the comments and make them clearer
+
+#578 WAB manifest headers - General consensus is that the test appears incorrect, but changing it will cause the RI to fail. Grzegorz to do some additional debug to determine why the RI behaves as it does in case this is another case of poor commenting in the tests.
+
+
 # 2023-03-29 Call
 
 Attendees:
