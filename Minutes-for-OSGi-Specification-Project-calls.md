@@ -25,6 +25,9 @@ During this call the following issues were discussed:
 
 #578 WAB manifest headers - General consensus is that the test appears incorrect, but changing it will cause the RI to fail. Grzegorz to do some additional debug to determine why the RI behaves as it does in case this is another case of poor commenting in the tests.
 
+## AOB
+
+Grzegorz has offered to begin a specification update for chapter 128 (Web Container) to cover moving to the Jakarta namespace
 
 # 2023-03-29 Call
 
