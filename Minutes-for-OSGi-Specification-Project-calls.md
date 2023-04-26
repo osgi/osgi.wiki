@@ -1,5 +1,34 @@
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2023-04-23 - 1500 UTC
+
+## Participants
+
+* Stefan Bischof
+* Jürgen Albert
+* Grzegorz Grzybek
+* Hannes Wellmann
+* Thomas Watson
+* Christoph Läubrich
+* Todor Boev
+* Tim Ward
+
+## Topics
+
+* Issues
+  * Flacky CDI Test 
+  * Stefan talks about #584 - Optionals for the Converter
+    * Stefan suggests splitting the issue. One for the original intend and one for the handling of missing attributes in maps.
+    * Will be split, so Stefans PR can move on.
+
+## PRs
+
+* Discussed several TCP fix PRs
+  * #583
+  * #582
+
+Meeting ends 1542 UTC
+
 # 2023-040-12 Call
 
 Attendees:
