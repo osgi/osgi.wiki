@@ -6,6 +6,7 @@ Welcome to the OSGi wiki!
 
 ## Release Plans
 
+* [Compendium Release 8.1](https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8.2)
 * [Compendium Release 8.1](https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8.1)
 * [Core Release 8](https://github.com/osgi/osgi/wiki/Release-Plan:-Core-R8)
 * [Compendium Release 8](https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8)
