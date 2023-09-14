@@ -1,4 +1,4 @@
-This is the Release Plan for Compendium Release 8.1 (R8.1).
+This is the Release Plan for Compendium Release 8.2 (R8.2).
 
 ## Content Plan
 
