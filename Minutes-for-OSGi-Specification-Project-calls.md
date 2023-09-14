@@ -1,3 +1,6 @@
+>**WARNING**  
+> The minutes of these calls are now sent out via the osgi-dev mailing list. This provides a better long-term archive of decisions, and gives more opportunity for the community to reply/get involved.
+
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
 # 2023-04-23 - 1500 UTC
