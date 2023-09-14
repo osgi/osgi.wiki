@@ -2,7 +2,7 @@ Welcome to the OSGi wiki!
 
 ## Minutes
 
-* [OSGi Specification Project calls](Minutes-for-OSGi-Specification-Project-calls)
+* [OSGi Specification Project calls](Minutes-for-OSGi-Specification-Project-calls) **Note that these minutes are now sent out using the osgi-dev mailing list**
 
 ## Release Plans
 
