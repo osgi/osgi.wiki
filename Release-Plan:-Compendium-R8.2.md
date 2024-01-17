@@ -7,7 +7,7 @@ This is the Release Plan for Compendium Release 8.2 (R8.2).
 | Specification Name | Spec | TCK | Impl |
 |--------------------|------|-----|------|
 |[Jakarta WebSocket Whiteboard](https://github.com/osgi/osgi/wiki/Release:-Jakarta-WebSocket-Whiteboard-1.0) | Spec: 0% | TCK: 0% | Impl: 0% |
-|[Jakarta XML Web Services Whiteboard](https://github.com/osgi/osgi/wiki/Release:-Jakarta-XML-Web-Services-Whiteboard-1.0) | Spec: 0% | TCK: 0% | Impl: 0% |
+|[Jakarta XML Web Services Whiteboard](https://github.com/osgi/osgi/wiki/Release:-Jakarta-XML-Web-Services-Whiteboard-1.0) | Spec: 40% | TCK: 0% | Impl: 40% |
 
 
 ### Existing specifications with updates
