@@ -1,9 +1,39 @@
->**WARNING**  
+>**NOTE**  
 > The minutes of these calls are now sent out via the osgi-dev mailing list. This provides a better long-term archive of decisions, and gives more opportunity for the community to reply/get involved.
 
 [Pending PRs](https://github.com/osgi/osgi/pulls) and [Open Issues](https://github.com/osgi/osgi/issues) are generally discussed during spec project calls. These are not explicitly minuted as the history of these can be found in Github already.
 
+# 2024-01-18 - 1600 UTC
+
+## Participants
+
 # 2023-04-23 - 1500 UTC
+
+* Stefan Bischof
+* Tim Ward
+* David Bosschaert
+* Amit Kumar Mondal
+* Jürgen Albert
+* Tom Watson
+* Thomas Calmant
+* James Hunt
+
+Christophe has made an update to the upcoming Whiteboard Specification for Jakarta™ XML Web Services spec for everyone to review. We need to get a built pdf of the chapter for review. Tim/Stefan/Christophe will produce and attache to the wiki.
+
+Update of servlet whiteboard spec, PR https://github.com/osgi/osgi/pull/611 - David suggests to avoid increasing the major version of the spec and do a minor update if possible. 
+After some discussion consensus is that a minor update should work, bringing this spec to version 2.1
+
+Typed Event Spec 1.1  
+James says that he finds the definition of history control too loose.  
+Tim asks James for a proposal.  
+Long discussion about implementation details / how to achieve this.
+
+Discussion about support for Java Records in Type Safe Events.  
+Records were introduced in Java 16 so have been in 2 LTS releases. OTOH an implementation of the Type Safe Events spec should not be required to support records when running on an older Java implementation.
+
+
+
+
 
 ## Participants
 
