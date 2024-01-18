@@ -7,8 +7,6 @@
 
 ## Participants
 
-# 2023-04-23 - 1500 UTC
-
 * Stefan Bischof
 * Tim Ward
 * David Bosschaert
@@ -33,6 +31,7 @@ Records were introduced in Java 16 so have been in 2 LTS releases. OTOH an imple
 
 
 
+# 2023-04-23 - 1500 UTC
 
 
 ## Participants
