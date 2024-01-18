@@ -16,7 +16,7 @@
 * Thomas Calmant
 * James Hunt
 
-Christophe has made an update to the upcoming Whiteboard Specification for Jakarta™ XML Web Services spec for everyone to review. We need to get a built pdf of the chapter for review. Tim/Stefan/Christophe will produce and attache to the wiki.
+Christophe has made an update to the upcoming Whiteboard Specification for Jakarta™ XML Web Services spec for everyone to review. We need to get a built pdf of the chapter for review. Tim/Stefan/Christophe will produce and attach to the wiki.
 
 Update of servlet whiteboard spec, PR https://github.com/osgi/osgi/pull/611 - David suggests to avoid increasing the major version of the spec and do a minor update if possible. 
 After some discussion consensus is that a minor update should work, bringing this spec to version 2.1
