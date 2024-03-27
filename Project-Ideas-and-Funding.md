@@ -4,10 +4,15 @@ We are currently looking into new funding opportunities for concrete Projects. T
 
 Please note, that this is not intended to be a document to discuss the separate entries. It shall only be a collection of ideas, we can build upon. 
 
+
 # Possible Funding Sources
 
+Please feel free to add to this list as well.
+
 * https://www.sovereigntechfund.de/
+  * German Fund, for open source base technologies that usually are not on the for front of public attention. A list of past Investments can be found here: https://www.sovereigntechfund.de/tech
 * https://prototypefund.de/
+  * Funds individuals and Prototype Ideas.
 
 # Projects
 
