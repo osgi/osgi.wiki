@@ -12,7 +12,7 @@ Please feel free to add to this list as well.
 * https://www.sovereigntechfund.de/
   * German Fund, for open source base technologies that usually are not on the for front of public attention. A list of past Investments can be found here: https://www.sovereigntechfund.de/tech
 * https://prototypefund.de/
-  * Funds individuals and Prototype Ideas.
+  * Funds individuals and prototype ideas.
 
 # Projects
 
