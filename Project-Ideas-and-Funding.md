@@ -4,8 +4,7 @@ We are currently looking into new funding opportunities for concrete Projects. T
 
 Please note, that this is not intended to be a document to discuss the separate entries. It shall only be a collection of ideas, we can build upon. 
 
-
-# Possible Funding Sources
+# Possible funding sources
 
 Please feel free to add to this list as well.
 
@@ -21,3 +20,5 @@ Please feel free to add to this list as well.
   * Markdown instead of DocBook
 * BND Integration for VSCode and IntelliJ
 * BND and PDE merge
+
+
