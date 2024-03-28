@@ -20,5 +20,17 @@ Please feel free to add to this list as well.
   * Markdown instead of DocBook
 * BND Integration for VSCode and IntelliJ
 * BND and PDE merge
+* Improve applicability of OSGi for embedded systems
+  * Support for the Realtime Specification for Java
+  * Support for resource limit enforcement
+  * Support for messaging integration (Safe Event Service and Remote Messaging)
+  * First class integration of Java Units of Measurement (JSR-363)
+  * Improve feature support
+  --- Rationale
+  * OSGi supports tracking software content management and origination
+  * 70% of Security Problems arise from lack of memory safety (Probably higher in embedded systems)
+    OSGi can ensure memory safety
+  * OSGi supports remote management software management and secure OTA
+  * OSGi provide a service oriented architecture for more flexible Software defined embedded applications
 
 
