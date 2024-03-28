@@ -26,7 +26,7 @@ Please feel free to add to this list as well.
   * Support for messaging integration (Safe Event Service and Remote Messaging)
   * First class integration of Java Units of Measurement (JSR-363)
   * Improve feature support
-  --- Rationale
+  * --- Rationale
   * OSGi supports tracking software content management and origination
   * 70% of Security Problems arise from lack of memory safety (Probably higher in embedded systems)
     OSGi can ensure memory safety
