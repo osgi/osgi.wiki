@@ -17,8 +17,18 @@ Please feel free to add to this list as well.
 
 * Refurbish OSGi Build, to become more accessible.
   * Migrate to Maven
+  * One git Repo per Spec Chapter (maybe not for Core)
+  * Update Testing Dependencies (junit 3->5)
+  * improve Test Quality and reduce time with better Test-Setup using OSGi-Test
   * Markdown instead of DocBook
+* OSGi-TCK execution in Compatible Implementation Repo
+* OSGi-Test
+  * improve Documentation and Examples
+  * add Service/Framework/Config-EventRecorders and Assertions and Waits
 * BND Integration for VSCode and IntelliJ
+* SAT Solver for OSGI-Resolver
+* OSGi Bootstrap using Features and FeatureLauncher
+* OSGi Bundle Quality Analysis Plugin
 * BND and PDE merge
 * Improve applicability of OSGi for embedded systems
   * Support for the Realtime Specification for Java
