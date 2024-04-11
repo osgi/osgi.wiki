@@ -30,6 +30,7 @@ Please feel free to add to this list as well.
 * SAT Solver for OSGu-Resolver
 * OSGi Bootstrap using Features and FeatureLauncher
 * OSGi Bundle Quality Analysis Plugin
+* split Repository of Felix Implementations into several repos and add CI 
 * BND and PDE merge
 * new or updated on existing Specs or TCK
   * Messaging Spec (SPEC/TCK)
