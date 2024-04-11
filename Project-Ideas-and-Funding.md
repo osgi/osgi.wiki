@@ -21,12 +21,13 @@ Please feel free to add to this list as well.
   * Update Testing Dependencies (junit 3->5)
   * improve Test Quality and reduce time with better Test-Setup using OSGi-Test
   * Markdown instead of DocBook
-* OSGi-TCK execution in Compatible Implementation Repo
+* OSGi-TCK execution in CI Flow of compatible implementation Repositories
 * OSGi-Test
-  * improve Documentation and Examples
+  * improve documentation and Examples
   * add Service/Framework/Config-EventRecorders and Assertions and Waits
 * BND Integration for VSCode and IntelliJ
-* SAT Solver for OSGI-Resolver
+* integrate new Java LanguageFeatures in compatibe Implementations 
+* SAT Solver for OSGu-Resolver
 * OSGi Bootstrap using Features and FeatureLauncher
 * OSGi Bundle Quality Analysis Plugin
 * BND and PDE merge
