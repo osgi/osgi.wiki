@@ -31,6 +31,10 @@ Please feel free to add to this list as well.
 * OSGi Bootstrap using Features and FeatureLauncher
 * OSGi Bundle Quality Analysis Plugin
 * BND and PDE merge
+* new or updated on existing Specs or TCK
+  * Messaging Spec (SPEC/TCK)
+  * SOAP (TCK)
+  * Websocket (TCK)
 * Improve applicability of OSGi for embedded systems
   * Support for the Realtime Specification for Java
   * Support for resource limit enforcement
