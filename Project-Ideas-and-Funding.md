@@ -25,6 +25,12 @@ Please feel free to add to this list as well.
 * OSGi-Test
   * improve documentation and Examples
   * add Service/Framework/Config-EventRecorders and Assertions and Waits
+* OpenRewrite Tooling Support
+  * Use of Annotation
+  * Eclipse Plugin to Nativ OSGI-Support
+  * Version Updates
+  * Documentations on OSGi Annotated Classes/Methods/Fields
+  * Activato to DS-Component
 * BND Integration for VSCode and IntelliJ
 * integrate new Java LanguageFeatures in compatibe Implementations 
 * SAT Solver for OSGu-Resolver
