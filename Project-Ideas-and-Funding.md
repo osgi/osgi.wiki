@@ -22,7 +22,7 @@ Please feel free to add to this list as well.
   * improve Test Quality and reduce time with better Test-Setup using OSGi-Test
   * Markdown instead of DocBook
 * OSGi-TCK execution in CI Flow of compatible implementation Repositories
-  * Improve Usage of TCk
+  * Improve Usage of TCK
   * Improve TCK into Equinox
   * Improve TCK Felix Framework
   * all Major Implementation of the Compenium Specifications
@@ -37,10 +37,10 @@ Please feel free to add to this list as well.
   * Activato to DS-Component
 * BND Integration for VSCode and IntelliJ
 * integrate new Java LanguageFeatures in compatibe Implementations 
-* SAT Solver for OSGu-Resolver
+* SAT Solver for OSGi-Resolver
 * OSGi Bootstrap using Features and FeatureLauncher
 * OSGi Bundle Quality Analysis Plugin
-* split Repository of Felix Implementations into several repos and add CI 
+* split Repository of Felix Implementations into several repos and add CI
 * BND and PDE merge
 * new or updated on existing Specs or TCK
   * Messaging Spec (SPEC/TCK)
