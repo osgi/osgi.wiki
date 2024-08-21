@@ -22,6 +22,10 @@ Please feel free to add to this list as well.
   * improve Test Quality and reduce time with better Test-Setup using OSGi-Test
   * Markdown instead of DocBook
 * OSGi-TCK execution in CI Flow of compatible implementation Repositories
+  * Improve Usage of TCk
+  * Improve TCK into Equinox
+  * Improve TCK Felix Framework
+  * all Major Implementation of the Compenium Specifications
 * OSGi-Test
   * improve documentation and Examples
   * add Service/Framework/Config-EventRecorders and Assertions and Waits
