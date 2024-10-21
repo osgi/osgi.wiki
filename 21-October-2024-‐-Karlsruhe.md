@@ -13,7 +13,7 @@ There are four relevant versions:
 * TCK 
 * Impl
 
-**N.B. Self implemented API (e.g. Promises, Converter) use the API version for the impl)
+**N.B. Self implemented API (e.g. Promises, Converter) use the API version for the impl)**
 
 Decisions: 
 1. The API and specification specifications *must always* be the same and change as follows:
