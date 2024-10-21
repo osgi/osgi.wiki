@@ -17,7 +17,7 @@ There are four relevant versions:
 
 Decisions: 
 1. The API and specification specifications *must always* be the same and change as follows:
-  * Major version - Never changes. Breaking changes are a new specification (see Jakarta Servlet, Jakarta Rest...)
+  * Major version - Never changes. Breaking changes are a new specification (see Jakarta Servlet, Jakarta Rest...) with the next major version number.
   * Minor version - Changes whenever the API changes, or when the specification adds a new feature.
   * Micro version - Clarifying Java Doc/Specification that makes *no* change to expected behaviour, bug fixes for self-implemented API
 2. The TCK implementation *must* share the same Major/Minor version as the API and specification. Micro updates occur to fix bugs in the TCK which aren't specification changes.
