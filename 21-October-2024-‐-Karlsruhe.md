@@ -96,4 +96,15 @@ Move the `groupId` to `org.eclipse.osgi-technology.service.jakartars`. Set up th
 <img src="https://github.com/user-attachments/assets/fcd747ba-fc9f-4571-bd16-b416ecf80ad4" width="400"/>
 
 
+## Specification status
 
+
+| Title | Spec | TCK | Impl |
+|-------|------|-----|------|
+| Jakarta Persistence | DIM | DIM | DIM |
+| Transaction Control | ? | ? | ? |
+| Typed Events | Kentyou 95% | Aicas ? | Kentyou 95% |
+| Feature Launcher | Kentyou 95% | DIM ? | Kentyou 70% |
+| XML Web Services | Christoph Läubrich ? | Kentyou 0% | Stefan Bischof ? |
+| Web Sockets |  Christoph Läubrich ? | ? | Stefan Bischof ? |
+| Resource Enforcement |  |  |  |
