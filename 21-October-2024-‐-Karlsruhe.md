@@ -1,0 +1,40 @@
+# Meeting notes from Karlsruhe
+
+## Build updates
+
+Discussing how the build should work for us
+
+### Versioning
+
+There are four relevant versions:
+
+* API
+* Specification
+* TCK 
+* Impl
+
+**N.B. Self implemented API (e.g. Promises, Converter) use the API version for the impl)
+
+Decisions: 
+1. The API and specification specifications *must always* be the same and change as follows:
+  * Major version - Never changes. Breaking changes are a new specification (see Jakarta Servlet, Jakarta Rest...)
+  * Minor version - Changes whenever the API changes, or when the specification adds a new feature.
+  * Micro version - Clarifying Java Doc/Specification that makes *no* change to expected behaviour, bug fixes for self-implemented API
+2. The TCK implementation *must* share the same Major/Minor version as the API and specification. Micro updates occur to fix bugs in the TCK which aren't specification changes.
+3. The implementation version is totally independent of the specification and determined by the implementor. 
+
+Note that the above decisions require that the TCK can be released independently, and that the API/spec must always be released together. Frequently the three parts will need to be released together (for example a new minor version).
+
+
+### Artifact naming
+
+The TCK should use a different group id from the API.
+
+API -> `org.osgi`
+TCK -> `org.osgi.tck`
+
+
+### Overall build
+
+The individual specifications must be *independently* releasable, however the overall specification published externally must include all chapters. This is because each chapter may link to other chapters.
+
