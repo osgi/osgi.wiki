@@ -55,3 +55,32 @@ The individual specifications must be *independently* releasable, however the ov
 
 Micro changes do not require approval from the steering committee (although lazy consensus is recommended)
 All other releases require approval from the steering committee.
+
+
+## OSGi Technology
+
+All OSGi technology projects are now under https://github.com/eclipse-osgi-technology/
+
+### Namespacing for future projects
+
+All group ids must be of the form `org.eclipse.osgi-technology.*`
+
+* Compendium Specification implementations use `service.xxx` where the `xxx` is the specification slug
+* Framework implementation(s) use `framework.xxx`
+* Tooling use `tools.*`
+
+
+### OSGi Test
+
+This should be "given" to the specification project. It's a hard dependency of all the TCKs and we wish to avoid a dependency from `org.osgi` on `org.eclipse.osgi-technology`. The OSGi Test project will still be managed as an externally available resource.
+
+### Jakarta REST
+
+This project has been moved already.
+
+Move the `groupId` to `org.eclipse.osgi-technology.service.jakartars`. Set up the relocation in Maven as in
+
+<img src="https://github.com/user-attachments/assets/fcd747ba-fc9f-4571-bd16-b416ecf80ad4" width="400"/>
+
+
+
