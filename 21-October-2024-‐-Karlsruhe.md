@@ -50,3 +50,8 @@ The individual specifications must be *independently* releasable, however the ov
 1. Artifacts *must* end up in Maven Central
 2. Sources must use the normal Maven artifact layout (sources in `sources` classifier, not OSGI-OPT)
 
+
+### Release process
+
+Micro changes do not require approval from the steering committee (although lazy consensus is recommended)
+All other releases require approval from the steering committee.
