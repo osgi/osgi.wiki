@@ -38,3 +38,8 @@ TCK -> `org.osgi.tck`
 
 The individual specifications must be *independently* releasable, however the overall specification published externally must include all chapters. This is because each chapter may link to other chapters.
 
+### Deployment
+
+1. Artifacts *must* end up in Maven Central
+2. Sources must use the normal Maven artifact layout (sources in `sources` classifier, not OSGI-OPT)
+
