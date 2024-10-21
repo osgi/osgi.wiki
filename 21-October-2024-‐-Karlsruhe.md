@@ -35,6 +35,12 @@ API -> `org.osgi`
 TCK -> `org.osgi.tck`
 
 
+### Testing the tests
+
+We have *one* implementation running against the TCK as part of the build. This proves that the tests can run and pass. It is not intended to mark that implementation as preferred or better, just to test the tests.
+
+Every implementation is recommended to run the TCK as part of their own testing.
+
 ### Overall build
 
 The individual specifications must be *independently* releasable, however the overall specification published externally must include all chapters. This is because each chapter may link to other chapters.
