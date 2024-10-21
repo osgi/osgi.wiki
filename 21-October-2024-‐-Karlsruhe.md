@@ -31,6 +31,7 @@ Note that the above decisions require that the TCK can be released independently
 The TCK should use a different group id from the API.
 
 API -> `org.osgi`
+
 TCK -> `org.osgi.tck`
 
 
