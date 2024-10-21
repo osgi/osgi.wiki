@@ -69,6 +69,19 @@ All group ids must be of the form `org.eclipse.osgi-technology.*`
 * Framework implementation(s) use `framework.xxx`
 * Tooling use `tools.*`
 
+Examples: `org.eclipse.osgi-technology.service.jakartars`, `org.eclipse.osgi-technology.service.featurelauncher`
+
+Artifact ids *should* be short and meaningful
+
+For example: `parent`, `server`, `jetty.connector`
+
+Symbolic names *should be* `${groupId}.${artifactId}` but *must be* `${groupId}.*`
+
+Jar names *must be* `<symbolic name><version...>.jar` according to the "normal" maven naming rules for GAV. This can be achieved by setting the project final name.
+
+Package names *should be* `org.eclipse.osgitech.xxx` where `xxx` matches the group id discriminator, or sub-packages of this.
+
+For example: `org.eclipse.osgitech.service.jakartars.jetty` `org.eclipse.osgitech.service.featurelauncher.launcher`
 
 ### OSGi Test
 
