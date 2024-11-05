@@ -4,6 +4,8 @@ Welcome to the OSGi wiki!
 
 * [OSGi Specification Project calls](Minutes-for-OSGi-Specification-Project-calls) **Note that these minutes are now sent out using the osgi-dev mailing list**
 
+* [Face to Face Meetings](Face-to-Face-meetings)
+
 ## Release Plans
 
 * [Compendium Release 8.2](https://github.com/osgi/osgi/wiki/Release-Plan:-Compendium-R8.2)
